@@ -106,6 +106,7 @@ const BADGES = [
 
 const badge = ([label, logo]) => {
   const alt = label.replace(/%20/g, " ").replace(/--/g, "-");
+  if (logo && logo.endsWith(".svg")) return `![${alt}](${logo})`;
   const icon = logo ? `&logo=${logo}` : "";
   return `![${alt}](https://img.shields.io/badge/-${label}-000?style=flat${icon})`;
 };
@@ -122,8 +123,7 @@ const AI_BADGES = [
   ["OpenCode", "opencode"],
   ["Claude", "claude"],
   ["GitHub%20Copilot", "githubcopilot"],
-  ["Gemini", "googlegemini"],
-  ["Codex", null],
+  ["Codex", "assets/badge-codex.svg"],
   ["Cursor", "cursor"],
 ];
 
