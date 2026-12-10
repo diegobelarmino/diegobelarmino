@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Cobrinha comendo a stack: full stack, python, n8n, llms, linux">
+  <title>Cobrinha comendo a stack</title>
+  <defs>
+    <radialGradient id="sg" cx="18%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#c8f751" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#c8f751" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.022" stroke-width="1"/>
+    </pattern>
+    <path id="snakePath" d="M -60 138.3 L -54 135.5 L -48 132.9 L -42 130.4 L -36 128.0 L -30 125.9 L -24 124.0 L -18 122.4 L -12 120.9 L -6 119.8 L 0 118.9 L 6 118.3 L 12 118.0 L 18 118.0 L 24 118.3 L 30 118.9 L 36 119.8 L 42 120.9 L 48 122.4 L 54 124.0 L 60 125.9 L 66 128.0 L 72 130.4 L 78 132.9 L 84 135.5 L 90 138.3 L 96 141.1 L 102 144.0 L 108 147.0 L 114 150.0 L 120 152.9 L 126 155.8 L 132 158.7 L 138 161.4 L 144 164.0 L 150 166.4 L 156 168.7 L 162 170.7 L 168 172.6 L 174 174.1 L 180 175.5 L 186 176.5 L 192 177.3 L 198 177.8 L 204 178.0 L 210 177.9 L 216 177.5 L 222 176.8 L 228 175.9 L 234 174.6 L 240 173.1 L 246 171.4 L 252 169.4 L 258 167.2 L 264 164.8 L 270 162.3 L 276 159.6 L 282 156.8 L 288 153.9 L 294 151.0 L 300 148.0 L 306 145.0 L 312 142.1 L 318 139.2 L 324 136.4 L 330 133.7 L 336 131.2 L 342 128.8 L 348 126.6 L 354 124.6 L 360 122.9 L 366 121.4 L 372 120.1 L 378 119.2 L 384 118.5 L 390 118.1 L 396 118.0 L 402 118.2 L 408 118.7 L 414 119.5 L 420 120.5 L 426 121.9 L 432 123.4 L 438 125.3 L 444 127.3 L 450 129.6 L 456 132.0 L 462 134.6 L 468 137.3 L 474 140.2 L 480 143.1 L 486 146.0 L 492 149.0 L 498 152.0 L 504 154.9 L 510 157.7 L 516 160.5 L 522 163.1 L 528 165.6 L 534 168.0 L 540 170.1 L 546 172.0 L 552 173.6 L 558 175.1 L 564 176.2 L 570 177.1 L 576 177.7 L 582 178.0 L 588 178.0 L 594 177.7 L 600 177.1 L 606 176.2 L 612 175.1 L 618 173.6 L 624 172.0 L 630 170.1 L 636 168.0 L 642 165.6 L 648 163.1 L 654 160.5 L 660 157.7 L 666 154.9 L 672 152.0 L 678 149.0 L 684 146.0 L 690 143.1 L 696 140.2 L 702 137.3 L 708 134.6 L 714 132.0 L 720 129.6 L 726 127.3 L 732 125.3 L 738 123.4 L 744 121.9 L 750 120.5 L 756 119.5 L 762 118.7 L 768 118.2 L 774 118.0 L 780 118.1 L 786 118.5 L 792 119.2 L 798 120.1 L 804 121.4 L 810 122.9 L 816 124.6 L 822 126.6 L 828 128.8 L 834 131.2 L 840 133.7 L 846 136.4 L 852 139.2 L 858 142.1 L 864 145.0 L 870 148.0 L 876 151.0 L 882 153.9 L 888 156.8 L 894 159.6 L 900 162.3 L 906 164.8 L 912 167.2 L 918 169.4 L 924 171.4 L 930 173.1 L 936 174.6 L 942 175.9 L 948 176.8 L 954 177.5 L 960 177.9 L 966 178.0 L 972 177.8 L 978 177.3 L 984 176.5 L 990 175.5 L 996 174.1 L 1002 172.6 L 1008 170.7 L 1014 168.7 L 1020 166.4 L 1026 164.0 L 1032 161.4 L 1038 158.7 L 1044 155.8 L 1050 152.9 L 1056 150.0" fill="none"/>
+  </defs>
+
+  <rect width="1000" height="240" fill="#08090c"/>
+  <rect width="1000" height="240" fill="url(#sgrid)"/>
+  <rect width="1000" height="240" fill="url(#sg)"/>
+
+  <text x="28" y="40" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.8">[[MINIGAME]]</text>
+  <text x="130" y="40" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.8">PONTOS</text>
+  <text x="952" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+      letter-spacing="1.6" fill="#c8f751" opacity="0">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.1497;0.1537;1"
+        dur="11s" repeatCount="indefinite"/>
+      000
+    </text><text x="952" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+      letter-spacing="1.6" fill="#c8f751" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1497;0.1497;0.3220;0.3260;1"
+        dur="11s" repeatCount="indefinite"/>
+      001
+    </text><text x="952" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+      letter-spacing="1.6" fill="#c8f751" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3220;0.3220;0.4944;0.4984;1"
+        dur="11s" repeatCount="indefinite"/>
+      002
+    </text><text x="952" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+      letter-spacing="1.6" fill="#c8f751" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4944;0.4944;0.6610;0.6650;1"
+        dur="11s" repeatCount="indefinite"/>
+      003
+    </text><text x="952" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+      letter-spacing="1.6" fill="#c8f751" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6610;0.6610;0.8333;0.8373;1"
+        dur="11s" repeatCount="indefinite"/>
+      004
+    </text><text x="952" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+      letter-spacing="1.6" fill="#c8f751" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.8333;0.8333;1"
+        dur="11s" repeatCount="indefinite"/>
+      005
+    </text>
+
+  <line x1="28" y1="60" x2="972" y2="60" stroke="#12171e"/>
+  <line x1="28" y1="214" x2="972" y2="214" stroke="#12171e"/>
+
+  
+    <g>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.1497;0.1617;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="55" y="132" width="110" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
+      <text x="110" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
+        letter-spacing="1.4" fill="#8a94a3">FULL STACK</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.3220;0.3340;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="262" y="132" width="76" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
+      <text x="300" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
+        letter-spacing="1.4" fill="#8a94a3">PYTHON</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.4944;0.5064;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="464.5" y="132" width="51" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
+      <text x="490" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
+        letter-spacing="1.4" fill="#8a94a3">N8N</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.6610;0.6730;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="650" y="132" width="60" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
+      <text x="680" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
+        letter-spacing="1.4" fill="#8a94a3">LLMS</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8333;0.8453;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="836" y="132" width="68" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
+      <text x="870" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
+        letter-spacing="1.4" fill="#8a94a3">LINUX</text>
+    </g>
+  
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1497;0.1557;0.1997;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="105" y="145" width="10" height="10" fill="#c8f751"/>
+      <rect x="96" y="150" width="5" height="5" fill="#3ee8c4"/>
+      <rect x="119" y="150" width="5" height="5" fill="#3ee8c4"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.3220;0.3280;0.3720;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="295" y="145" width="10" height="10" fill="#c8f751"/>
+      <rect x="286" y="150" width="5" height="5" fill="#3ee8c4"/>
+      <rect x="309" y="150" width="5" height="5" fill="#3ee8c4"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4944;0.5004;0.5444;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="485" y="145" width="10" height="10" fill="#c8f751"/>
+      <rect x="476" y="150" width="5" height="5" fill="#3ee8c4"/>
+      <rect x="499" y="150" width="5" height="5" fill="#3ee8c4"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6610;0.6670;0.7110;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="675" y="145" width="10" height="10" fill="#c8f751"/>
+      <rect x="666" y="150" width="5" height="5" fill="#3ee8c4"/>
+      <rect x="689" y="150" width="5" height="5" fill="#3ee8c4"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8333;0.8393;0.8833;1"
+        dur="11s" repeatCount="indefinite"/>
+      <rect x="865" y="145" width="10" height="10" fill="#c8f751"/>
+      <rect x="856" y="150" width="5" height="5" fill="#3ee8c4"/>
+      <rect x="879" y="150" width="5" height="5" fill="#3ee8c4"/>
+    </g>
+  
+    <g>
+      <rect x="-6.5" y="-6.5" width="13" height="13" rx="2.5"
+        fill="#c8f751" opacity="1.00"/>
+      <circle cx="2.5" cy="-2.2" r="1.7" fill="#08090c"/>
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="0.00s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.95"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-0.16s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.91"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-0.32s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.86"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-0.48s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.82"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-0.64s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.78"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-0.80s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.73"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-0.96s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.69"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-1.12s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.64"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-1.28s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.59"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-1.44s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.55"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-1.60s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.51"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-1.76s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.46"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-1.92s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.42"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-2.08s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+    <g>
+      <rect x="-4.75" y="-4.75" width="9.5" height="9.5" rx="2.5"
+        fill="#93cf3e" opacity="0.37"/>
+      
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto" begin="-2.24s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>
+
+  <rect x="0.5" y="0.5" width="999" height="239" rx="12" fill="none" stroke="#1b222c"/>
+</svg>

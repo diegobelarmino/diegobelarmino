@@ -12,7 +12,7 @@
     <animate attributeName="opacity" values="0.15;0.55;0.15" dur="5s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="454" y="38" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">03</text>
+  <text x="454" y="38" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">06</text>
 
   <text x="26" y="66" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="28" fill="#e9edf2" letter-spacing="-0.6" transform="scale(0.95 1)">QUALIDADE</text>
   <text x="26" y="88" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3ee8c4" letter-spacing="1.6">APLICAÇÃO WEB</text>

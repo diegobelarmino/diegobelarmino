@@ -48,8 +48,12 @@ diego = {
   <td width="50%" align="center"><a href="https://github.com/diegobelarmino/inspecao"><img src="assets/projeto-inspecao.svg" alt="inspecao — biblioteca Python" width="440"></a></td>
 </tr>
 <tr>
+  <td width="50%" align="center"><a href="https://github.com/diegobelarmino/arvore-decisao-fraudes"><img src="assets/projeto-arvore-decisao-fraudes.svg" alt="Fraudes — classificação com árvore" width="440"></a></td>
+  <td width="50%" align="center"><a href="https://github.com/diegobelarmino/ml-vendas-scikit"><img src="assets/projeto-ml-vendas-scikit.svg" alt="Previsão — vendas com Scikit-Learn" width="440"></a></td>
+</tr>
+<tr>
+  <td width="50%" align="center"><a href="https://github.com/diegobelarmino/eda-netflix-top10"><img src="assets/projeto-eda-netflix-top10.svg" alt="Netflix EDA — análise reprodutível" width="440"></a></td>
   <td width="50%" align="center"><a href="https://github.com/diegobelarmino/trabalho-unifecaf"><img src="assets/projeto-trabalho-unifecaf.svg" alt="Qualidade — aplicação web" width="440"></a></td>
-  <td width="50%" align="center"><a href="https://github.com/diegobelarmino/estatistica-para-devs"><img src="assets/projeto-estatistica-para-devs.svg" alt="Estatística — análise de dados" width="440"></a></td>
 </tr>
 </table>
 
@@ -64,15 +68,11 @@ diego = {
 | **Cibersegurança** | Rocketseat | dez 2026 | `f87eaebd-15d5-4afa-83df-f45713168060` |
 | **Agentes de IA com n8n** | Rocketseat | nov 2026 | `473a796f-31ad-45f0-88bd-f31f591dfbe2` |
 
-![Commits](assets/titulo-commits.svg)
+![Cobrinha](assets/titulo-cobrinha.svg)
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake.svg">
-  <img alt="cobrinha comendo os commits de Diego Belarmino" width="880" src="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake.svg">
-</picture>
+![A cobrinha comendo a stack](assets/cobrinha.svg)
 
 </div>
 

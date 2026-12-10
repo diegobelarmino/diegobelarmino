@@ -326,6 +326,177 @@ function marqueeStrip() {
 </svg>`;
 }
 
+/* ── cobrinha que come a stack ───────────────────────────── */
+function snakeGame() {
+  const W = 1000;
+  const H = 240;
+  const T = 11; // duração de um ciclo, em segundos
+
+  const x0 = -60;
+  const x1 = 1060;
+  const mid = 148;
+  const amp = 30;
+  const period = 380;
+  const step = 6;
+
+  /* caminho: senoide que cruza o eixo exatamente nos itens */
+  const samples = [];
+  for (let x = x0; x <= x1; x += step) {
+    const y = mid + amp * Math.sin(((x - 110) / period) * Math.PI * 2);
+    samples.push({ x, y });
+  }
+
+  /* comprimento de arco acumulado, para acertar o instante da mordida */
+  const cum = [0];
+  for (let i = 1; i < samples.length; i++) {
+    const dx = samples[i].x - samples[i - 1].x;
+    const dy = samples[i].y - samples[i - 1].y;
+    cum.push(cum[i - 1] + Math.hypot(dx, dy));
+  }
+  const total = cum[cum.length - 1];
+
+  const fracAt = (x) => {
+    let best = 0;
+    let dist = Infinity;
+    samples.forEach((s, i) => {
+      const d = Math.abs(s.x - x);
+      if (d < dist) {
+        dist = d;
+        best = i;
+      }
+    });
+    return cum[best] / total;
+  };
+
+  const path = `M ${samples.map((s) => `${s.x} ${s.y.toFixed(1)}`).join(" L ")}`;
+  const items = [
+    { x: 110, label: "FULL STACK" },
+    { x: 300, label: "PYTHON" },
+    { x: 490, label: "N8N" },
+    { x: 680, label: "LLMS" },
+    { x: 870, label: "LINUX" },
+  ];
+
+  const eats = items.map((it) => fracAt(it.x));
+
+  /* cada item some no instante em que a cabeça chega */
+  const itemSvg = items
+    .map((it, i) => {
+      const f = eats[i];
+      const w = Math.round(it.label.length * 8.4 + 26);
+      const x = it.x - w / 2;
+      const fade = Math.min(f + 0.012, 0.999);
+
+      return `
+    <g>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;${f.toFixed(4)};${fade.toFixed(4)};1"
+        dur="${T}s" repeatCount="indefinite"/>
+      <rect x="${x}" y="132" width="${w}" height="30" rx="15" fill="${P.bg2}" stroke="${P.line}"/>
+      <text x="${it.x}" y="152" text-anchor="middle" font-family="${P.mono}" font-size="11.5"
+        letter-spacing="1.4" fill="${P.muted}">${esc(it.label)}</text>
+    </g>`;
+    })
+    .join("");
+
+  /* estouro no momento da mordida */
+  const bursts = items
+    .map((it, i) => {
+      const f = eats[i];
+      const a = f.toFixed(4);
+      const b = Math.min(f + 0.006, 0.998).toFixed(4);
+      const c = Math.min(f + 0.05, 0.999).toFixed(4);
+
+      return `
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;${a};${b};${c};1"
+        dur="${T}s" repeatCount="indefinite"/>
+      <rect x="${it.x - 5}" y="${145}" width="10" height="10" fill="${P.accent}"/>
+      <rect x="${it.x - 14}" y="${150}" width="5" height="5" fill="${P.accent2}"/>
+      <rect x="${it.x + 9}" y="${150}" width="5" height="5" fill="${P.accent2}"/>
+    </g>`;
+    })
+    .join("");
+
+  /* placar: cada número fica visível até a próxima mordida */
+  const scores = Array.from({ length: items.length + 1 }, (_, k) => {
+    const start = k === 0 ? 0 : eats[k - 1];
+    const isLast = k === items.length;
+    const end = isLast ? 1 : eats[k];
+    const value = String(k).padStart(3, "0");
+    const s = start.toFixed(4);
+
+    let values;
+    let keyTimes;
+
+    if (k === 0) {
+      values = "1;1;0;0";
+      keyTimes = `0;${end.toFixed(4)};${Math.min(end + 0.004, 0.999).toFixed(4)};1`;
+    } else if (isLast) {
+      values = "0;0;1;1";
+      keyTimes = `0;${s};${s};1`;
+    } else {
+      values = "0;0;1;1;0;0";
+      keyTimes = `0;${s};${s};${end.toFixed(4)};${Math.min(end + 0.004, 0.999).toFixed(4)};1`;
+    }
+
+    return `<text x="952" y="40" text-anchor="end" font-family="${P.mono}" font-size="11"
+      letter-spacing="1.6" fill="${P.accent}" opacity="0">
+      <animate attributeName="opacity" values="${values}" keyTimes="${keyTimes}"
+        dur="${T}s" repeatCount="indefinite"/>
+      ${value}
+    </text>`;
+  }).join("");
+
+  /* corpo: cada segmento segue o mesmo caminho com atraso */
+  const segments = Array.from({ length: 15 }, (_, i) => {
+    const head = i === 0;
+    const size = head ? 13 : 9.5;
+    const delay = (-i * 0.16).toFixed(2);
+    const opacity = Math.max(0.35, 1 - i * 0.045).toFixed(2);
+
+    return `
+    <g>
+      <rect x="${-size / 2}" y="${-size / 2}" width="${size}" height="${size}" rx="2.5"
+        fill="${head ? P.accent : "#93cf3e"}" opacity="${opacity}"/>
+      ${head ? `<circle cx="2.5" cy="-2.2" r="1.7" fill="${P.bg}"/>` : ""}
+      <animateMotion dur="${T}s" repeatCount="indefinite" rotate="auto" begin="${delay}s">
+        <mpath xlink:href="#snakePath" href="#snakePath"/>
+      </animateMotion>
+    </g>`;
+  }).join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Cobrinha comendo a stack: full stack, python, n8n, llms, linux">
+  <title>Cobrinha comendo a stack</title>
+  <defs>
+    <radialGradient id="sg" cx="18%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="${P.accent}" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="${P.accent}" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.022" stroke-width="1"/>
+    </pattern>
+    <path id="snakePath" d="${path}" fill="none"/>
+  </defs>
+
+  <rect width="${W}" height="${H}" fill="${P.bg}"/>
+  <rect width="${W}" height="${H}" fill="url(#sgrid)"/>
+  <rect width="${W}" height="${H}" fill="url(#sg)"/>
+
+  <text x="28" y="40" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">[[MINIGAME]]</text>
+  <text x="130" y="40" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">PONTOS</text>
+  ${scores}
+
+  <line x1="28" y1="60" x2="972" y2="60" stroke="${P.line2}"/>
+  <line x1="28" y1="214" x2="972" y2="214" stroke="${P.line2}"/>
+
+  ${itemSvg}
+  ${bursts}
+  ${segments}
+
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="none" stroke="${P.line}"/>
+</svg>`;
+}
+
 /* ── tabela de stack ─────────────────────────────────────── */
 function stackTable(stack) {
   const W = 1000;
@@ -485,15 +656,11 @@ ${rows.join("\n")}
 | --- | --- | --- | --- |
 ${certs}
 
-![Commits](assets/titulo-commits.svg)
+![Cobrinha](assets/titulo-cobrinha.svg)
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake.svg">
-  <img alt="cobrinha comendo os commits de Diego Belarmino" width="880" src="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake.svg">
-</picture>
+![A cobrinha comendo a stack](assets/cobrinha.svg)
 
 </div>
 
@@ -533,10 +700,11 @@ const files = {
   "titulo-stack.svg": sectionTitle("[[03_00_STACK]]", "COM O QUE", "EU TRABALHO"),
   "titulo-projetos.svg": sectionTitle("[[04_00_PROJETOS]]", "COISAS QUE", "EU CONSTRUÍ"),
   "titulo-credenciais.svg": sectionTitle("[[05_00_CREDENCIAIS]]", "O QUE EU", "PROVEI SABER"),
-  "titulo-commits.svg": sectionTitle("[[MOVIMENTO]]", "COMMITS EM", "MOVIMENTO"),
+  "titulo-cobrinha.svg": sectionTitle("[[MINIGAME]]", "A COBRINHA", "COME A STACK"),
   "titulo-contato.svg": sectionTitle("[[06_00_CONTATO]]", "VAMOS", "CONVERSAR"),
   "stack.svg": stackTable(d.stack),
   "faixa.svg": marqueeStrip(),
+  "cobrinha.svg": snakeGame(),
 };
 
 for (const p of d.projects) {
