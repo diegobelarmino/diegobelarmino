@@ -120,7 +120,7 @@ Segurança em profundidade: identidade, aplicação, API, infraestrutura e monit
 
 [![Credenciais](assets/titulo-credenciais.svg)](https://diegobelarmino.github.io/#certificacoes)
 
-| Certificação | Emissor | Credencial |
+| Credencial | Emissor | Código |
 | --- | --- | --- |
 | **AI-900 · Fundamentos de IA no Azure** | Fundação Bradesco · Microsoft | `14ED2CEF-2EC8-4BC2-BFAF-1D1BAD388186` |
 | **Oracle for Devs** | Rocketseat | `740673f5-f3d2-44ba-8688-9361921ab8b4` |

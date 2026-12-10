@@ -927,7 +927,7 @@ ${rows.join("\n")}
 
 [![Credenciais](assets/titulo-credenciais.svg)](https://diegobelarmino.github.io/#certificacoes)
 
-| Certificação | Emissor | Credencial |
+| Credencial | Emissor | Código |
 | --- | --- | --- |
 ${certs}
 
@@ -979,7 +979,7 @@ const files = {
   "titulo-processo.svg": sectionTitle("[[07_00_PROCESSO]]", "COMO EU", "ENTREGO"),
   "titulo-projetos.svg": sectionTitle("[[08_00_PROJETOS]]", "COISAS QUE", "EU CONSTRUÍ"),
   "titulo-formacao.svg": sectionTitle("[[09_00_EM_FORMACAO]]", "O QUE ESTOU", "APRENDENDO"),
-  "titulo-credenciais.svg": sectionTitle("[[10_00_CREDENCIAIS]]", "CREDENCIAIS", "& CERTIFICAÇÕES"),
+  "titulo-credenciais.svg": sectionTitle("[[10_00_CREDENCIAIS]]", "CREDENCIAIS", "& AUTENTICAÇÃO"),
   "titulo-cobrinha.svg": sectionTitle("[[MINIGAME]]", "A COBRINHA", "COME A STACK"),
   "titulo-contato.svg": sectionTitle("[[11_00_CONTATO]]", "VAMOS", "CONVERSAR"),
   "stack.svg": stackTable(d.stack),
