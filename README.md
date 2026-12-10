@@ -6,20 +6,29 @@
 
 [![Sobre](assets/titulo-sobre.svg)](https://diegobelarmino.github.io/#sobre)
 
-Desenvolvedor e analista de sistemas com **10+ anos** de código em produção. Atuo na área de Tecnologia da Informação da **Prefeitura Municipal de Catanduva** e sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
+Desenvolvedor full stack e analista de sistemas com **10+ anos** de código em produção. Atuo na área de Tecnologia da Informação da **Prefeitura Municipal de Catanduva** e sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
 
-Meu território é a stack que resolve problema de verdade: **Python e Flask** no backend, **MySQL** no dado, **Linux e VPS** no deploy — e, nos últimos anos, **automação com n8n e agentes de IA**.
+Trabalho as duas pontas: interfaces em **Next.js e React** na frente, **APIs em Python/Flask e Node.js** no back, **MySQL** no dado e **Linux/VPS** no deploy. Nos últimos anos o foco virou **automação com IA**: fluxos em **n8n**, **agentes** que integram sistemas e **LLMs** para decidir, resumir e executar.
 
 ```python
 diego = {
     "papel": "Senior Full Stack Engineer & Systems Analyst",
-    "stack": ["Python", "Flask", "MySQL", "Linux", "Node.js", "Next.js"],
-    "automacao": ["n8n", "agentes de IA", "Azure AI"],
+    "front": ["Next.js", "React", "TypeScript"],
+    "back": ["Python", "Flask", "Node.js", "APIs REST"],
+    "dados": ["MySQL", "Pandas"],
+    "ia": ["n8n", "agentes de IA", "LLMs", "Azure AI"],
+    "infra": ["Linux", "VPS", "Nginx", "GitHub Actions"],
     "onde": "Catanduva, SP · remoto",
     "empresa": "Actus Sistemas",
     "sitio": "https://diegobelarmino.github.io",
 }
 ```
+
+<div align="center">
+
+![Comandos e stack](assets/faixa.svg)
+
+</div>
 
 [![Stack](assets/titulo-stack.svg)](https://diegobelarmino.github.io/#stack)
 
@@ -54,6 +63,18 @@ diego = {
 | **Oracle for Devs** | Rocketseat | dez 2026 | `740673f5-f3d2-44ba-8688-9361921ab8b4` |
 | **Cibersegurança** | Rocketseat | dez 2026 | `f87eaebd-15d5-4afa-83df-f45713168060` |
 | **Agentes de IA com n8n** | Rocketseat | nov 2026 | `473a796f-31ad-45f0-88bd-f31f591dfbe2` |
+
+![Commits](assets/titulo-commits.svg)
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake.svg">
+  <img alt="cobrinha comendo os commits de Diego Belarmino" width="880" src="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake.svg">
+</picture>
+
+</div>
 
 [![Contato](assets/titulo-contato.svg)](https://diegobelarmino.github.io/#contato)
 

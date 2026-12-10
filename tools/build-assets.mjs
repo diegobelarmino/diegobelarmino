@@ -86,9 +86,9 @@ function banner(d) {
   const H = 440;
   const roles = [
     "CONSTRUO AUTOMAÇÕES COM AGENTES DE IA",
+    "DESENVOLVO FULL STACK COM NEXT.JS E PYTHON",
     "ADMINISTRO VPS LINUX DO BANCO AO NGINX",
-    "DESENHO APIS, BANCOS E INTEGRAÇÕES",
-    "ENTREGO SOFTWARE PARA O SETOR PÚBLICO",
+    "INTEGRO LLMS EM FLUXOS DE N8N",
   ];
 
   const CW = 7.15; // avanço aproximado da mono em 11.9px
@@ -127,8 +127,8 @@ function banner(d) {
     ["$ whoami", P.accent2],
     ["diego belarmino", P.muted],
     ["$ cat stack.txt", P.accent2],
-    ["python · flask · mysql", P.muted],
-    ["linux · vps · nginx · n8n", P.muted],
+    ["next.js · react · python", P.muted],
+    ["flask · mysql · n8n · llms", P.muted],
     ["$ systemctl status", P.accent2],
   ];
 
@@ -249,6 +249,83 @@ function sectionTitle(label, line1, line2 = "") {
 </svg>`;
 }
 
+/* ── faixa que passa ─────────────────────────────────────── */
+function marqueeStrip() {
+  const W0 = 1000;
+  const H = 96;
+  const perChar = 8.6;
+
+  const rows = [
+    {
+      y: 34,
+      text:
+        "$ python -m flask run   ·   $ mysql -u root -p   ·   $ nginx -s reload   ·   " +
+        "$ systemctl restart actus   ·   $ n8n start   ·   $ git push origin main   ·   ",
+      dur: 30,
+      reverse: false,
+    },
+    {
+      y: 76,
+      text:
+        "NEXT.JS · REACT · PYTHON · FLASK · MYSQL · N8N · AGENTES DE IA · LLMS · LINUX · NGINX · VPS · ",
+      dur: 38,
+      reverse: true,
+    },
+  ];
+
+  const rowsSvg = rows
+    .map((row) => {
+      const W = Math.round(row.text.length * perChar);
+      const copies = Math.ceil((W0 + W) / W) + 1;
+
+      const parts = row.text.split(/(\$)/).map((part) =>
+        part === "$"
+          ? `<tspan fill="${P.accent}">$</tspan>`
+          : `<tspan fill="${P.muted}">${esc(part)}</tspan>`
+      );
+
+      const texts = Array.from(
+        { length: copies },
+        (_, k) =>
+          `<text x="${k * W}" y="${row.y}" font-family="${P.mono}" font-size="11" ` +
+          `letter-spacing="1.2" textLength="${W}" lengthAdjust="spacing">` +
+          `${parts.join("")}</text>`
+      ).join("\n        ");
+
+      const from = row.reverse ? `-${W} 0` : "0 0";
+      const to = row.reverse ? "0 0" : `-${W} 0`;
+
+      return `
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="${from}" to="${to}"
+        dur="${row.dur}s" repeatCount="indefinite"/>
+      ${texts}
+    </g>`;
+    })
+    .join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W0}" height="${H}" viewBox="0 0 ${W0} ${H}" role="img" aria-label="Stack e comandos">
+  <title>Stack e comandos</title>
+  <defs>
+    <linearGradient id="fadeH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${P.bg}" stop-opacity="1"/>
+      <stop offset="12%" stop-color="${P.bg}" stop-opacity="0"/>
+      <stop offset="88%" stop-color="${P.bg}" stop-opacity="0"/>
+      <stop offset="100%" stop-color="${P.bg}" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="stripClip"><rect width="${W0}" height="${H}"/></clipPath>
+  </defs>
+  <g clip-path="url(#stripClip)">
+    <rect width="${W0}" height="${H}" fill="${P.bg}"/>
+    <line x1="0" y1="20" x2="${W0}" y2="20" stroke="${P.line2}"/>
+    <line x1="0" y1="54" x2="${W0}" y2="54" stroke="${P.line2}"/>
+    <line x1="0" y1="94" x2="${W0}" y2="94" stroke="${P.line2}"/>
+    ${rowsSvg}
+    <rect width="${W0}" height="${H}" fill="url(#fadeH)"/>
+  </g>
+</svg>`;
+}
+
 /* ── tabela de stack ─────────────────────────────────────── */
 function stackTable(stack) {
   const W = 1000;
@@ -360,20 +437,29 @@ function readme(d) {
 
 [![Sobre](assets/titulo-sobre.svg)](https://diegobelarmino.github.io/#sobre)
 
-Desenvolvedor e analista de sistemas com **10+ anos** de código em produção. Atuo na área de Tecnologia da Informação da **Prefeitura Municipal de Catanduva** e sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
+Desenvolvedor full stack e analista de sistemas com **10+ anos** de código em produção. Atuo na área de Tecnologia da Informação da **Prefeitura Municipal de Catanduva** e sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
 
-Meu território é a stack que resolve problema de verdade: **Python e Flask** no backend, **MySQL** no dado, **Linux e VPS** no deploy — e, nos últimos anos, **automação com n8n e agentes de IA**.
+Trabalho as duas pontas: interfaces em **Next.js e React** na frente, **APIs em Python/Flask e Node.js** no back, **MySQL** no dado e **Linux/VPS** no deploy. Nos últimos anos o foco virou **automação com IA**: fluxos em **n8n**, **agentes** que integram sistemas e **LLMs** para decidir, resumir e executar.
 
 \`\`\`python
 diego = {
     "papel": "Senior Full Stack Engineer & Systems Analyst",
-    "stack": ["Python", "Flask", "MySQL", "Linux", "Node.js", "Next.js"],
-    "automacao": ["n8n", "agentes de IA", "Azure AI"],
+    "front": ["Next.js", "React", "TypeScript"],
+    "back": ["Python", "Flask", "Node.js", "APIs REST"],
+    "dados": ["MySQL", "Pandas"],
+    "ia": ["n8n", "agentes de IA", "LLMs", "Azure AI"],
+    "infra": ["Linux", "VPS", "Nginx", "GitHub Actions"],
     "onde": "Catanduva, SP · remoto",
     "empresa": "Actus Sistemas",
     "sitio": "https://diegobelarmino.github.io",
 }
 \`\`\`
+
+<div align="center">
+
+![Comandos e stack](assets/faixa.svg)
+
+</div>
 
 [![Stack](assets/titulo-stack.svg)](https://diegobelarmino.github.io/#stack)
 
@@ -398,6 +484,18 @@ ${rows.join("\n")}
 | Certificação | Emissor | Data | Credencial |
 | --- | --- | --- | --- |
 ${certs}
+
+![Commits](assets/titulo-commits.svg)
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake.svg">
+  <img alt="cobrinha comendo os commits de Diego Belarmino" width="880" src="https://raw.githubusercontent.com/diegobelarmino/diegobelarmino/output/snake.svg">
+</picture>
+
+</div>
 
 [![Contato](assets/titulo-contato.svg)](https://diegobelarmino.github.io/#contato)
 
@@ -435,8 +533,10 @@ const files = {
   "titulo-stack.svg": sectionTitle("[[03_00_STACK]]", "COM O QUE", "EU TRABALHO"),
   "titulo-projetos.svg": sectionTitle("[[04_00_PROJETOS]]", "COISAS QUE", "EU CONSTRUÍ"),
   "titulo-credenciais.svg": sectionTitle("[[05_00_CREDENCIAIS]]", "O QUE EU", "PROVEI SABER"),
+  "titulo-commits.svg": sectionTitle("[[MOVIMENTO]]", "COMMITS EM", "MOVIMENTO"),
   "titulo-contato.svg": sectionTitle("[[06_00_CONTATO]]", "VAMOS", "CONVERSAR"),
   "stack.svg": stackTable(d.stack),
+  "faixa.svg": marqueeStrip(),
 };
 
 for (const p of d.projects) {

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96" role="img" aria-label="Stack e comandos">
+  <title>Stack e comandos</title>
+  <defs>
+    <linearGradient id="fadeH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#08090c" stop-opacity="1"/>
+      <stop offset="12%" stop-color="#08090c" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08090c" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#08090c" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="stripClip"><rect width="1000" height="96"/></clipPath>
+  </defs>
+  <g clip-path="url(#stripClip)">
+    <rect width="1000" height="96" fill="#08090c"/>
+    <line x1="0" y1="20" x2="1000" y2="20" stroke="#12171e"/>
+    <line x1="0" y1="54" x2="1000" y2="54" stroke="#12171e"/>
+    <line x1="0" y1="94" x2="1000" y2="94" stroke="#12171e"/>
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1342 0"
+        dur="30s" repeatCount="indefinite"/>
+      <text x="0" y="34" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" textLength="1342" lengthAdjust="spacing"><tspan fill="#8a94a3"></tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> python -m flask run   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> mysql -u root -p   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> nginx -s reload   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> systemctl restart actus   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> n8n start   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> git push origin main   ·   </tspan></text>
+        <text x="1342" y="34" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" textLength="1342" lengthAdjust="spacing"><tspan fill="#8a94a3"></tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> python -m flask run   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> mysql -u root -p   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> nginx -s reload   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> systemctl restart actus   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> n8n start   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> git push origin main   ·   </tspan></text>
+        <text x="2684" y="34" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" textLength="1342" lengthAdjust="spacing"><tspan fill="#8a94a3"></tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> python -m flask run   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> mysql -u root -p   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> nginx -s reload   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> systemctl restart actus   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> n8n start   ·   </tspan><tspan fill="#c8f751">$</tspan><tspan fill="#8a94a3"> git push origin main   ·   </tspan></text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="-808 0" to="0 0"
+        dur="38s" repeatCount="indefinite"/>
+      <text x="0" y="76" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" textLength="808" lengthAdjust="spacing"><tspan fill="#8a94a3">NEXT.JS · REACT · PYTHON · FLASK · MYSQL · N8N · AGENTES DE IA · LLMS · LINUX · NGINX · VPS · </tspan></text>
+        <text x="808" y="76" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" textLength="808" lengthAdjust="spacing"><tspan fill="#8a94a3">NEXT.JS · REACT · PYTHON · FLASK · MYSQL · N8N · AGENTES DE IA · LLMS · LINUX · NGINX · VPS · </tspan></text>
+        <text x="1616" y="76" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" textLength="808" lengthAdjust="spacing"><tspan fill="#8a94a3">NEXT.JS · REACT · PYTHON · FLASK · MYSQL · N8N · AGENTES DE IA · LLMS · LINUX · NGINX · VPS · </tspan></text>
+        <text x="2424" y="76" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" textLength="808" lengthAdjust="spacing"><tspan fill="#8a94a3">NEXT.JS · REACT · PYTHON · FLASK · MYSQL · N8N · AGENTES DE IA · LLMS · LINUX · NGINX · VPS · </tspan></text>
+    </g>
+    <rect width="1000" height="96" fill="url(#fadeH)"/>
+  </g>
+</svg>
