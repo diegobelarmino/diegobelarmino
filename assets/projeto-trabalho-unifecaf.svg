@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="268" viewBox="0 0 480 268" role="img" aria-label="Qualidade — aplicação web">
+  <title>Qualidade</title>
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8f751" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c8f751" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#c8f751" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="479" height="267" rx="10" fill="#0b0e13" stroke="#1b222c"/>
+  <rect x="0.5" y="0.5" width="479" height="267" rx="10" fill="none" stroke="url(#h)" stroke-width="1.5" opacity="0.6">
+    <animate attributeName="opacity" values="0.15;0.55;0.15" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="454" y="38" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">03</text>
+
+  <text x="26" y="66" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="28" fill="#e9edf2" letter-spacing="-0.6" transform="scale(0.95 1)">QUALIDADE</text>
+  <text x="26" y="88" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3ee8c4" letter-spacing="1.6">APLICAÇÃO WEB</text>
+
+  <text x="26" y="114" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a94a3">Gestão de qualidade e armazenamento de peças: cadastro,</text>
+  <text x="26" y="133" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a94a3">inspeção e painel de relatório por motivo de reprovação,</text>
+  <text x="26" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a94a3">com autenticação e MySQL por trás.</text>
+  
+      <rect x="26" y="212" width="51" height="22" rx="11" fill="none" stroke="#1b222c"/>
+      <text x="51.5" y="227" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#8a94a3" letter-spacing="0.8">FLASK</text>
+      <rect x="85" y="212" width="51" height="22" rx="11" fill="none" stroke="#1b222c"/>
+      <text x="110.5" y="227" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#8a94a3" letter-spacing="0.8">MYSQL</text>
+      <rect x="144" y="212" width="38" height="22" rx="11" fill="none" stroke="#1b222c"/>
+      <text x="163" y="227" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#8a94a3" letter-spacing="0.8">WEB</text>
+
+  <text x="26" y="254" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#5b6673" letter-spacing="1.2">CONCLUÍDO</text>
+</svg>

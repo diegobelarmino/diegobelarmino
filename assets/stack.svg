@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="404" viewBox="0 0 1000 404" role="img" aria-label="Stack">
+  <title>Stack</title>
+  <rect width="1000" height="404" fill="#08090c"/>
+  <text x="3" y="26" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.8">CAMADA</text>
+  <text x="233" y="26" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.8">FERRAMENTAS</text>
+  
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.15s" fill="freeze"/>
+      <line x1="0" y1="66" x2="1000" y2="66" stroke="#12171e"/>
+      <text x="3" y="98" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">FUNDAÇÃO</text>
+      <text x="233" y="98" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Python · TypeScript · Node.js · SQL · Git</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.22999999999999998s" fill="freeze"/>
+      <line x1="0" y1="120" x2="1000" y2="120" stroke="#12171e"/>
+      <text x="3" y="152" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">BACKEND</text>
+      <text x="233" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Flask · APIs REST · Autenticação · Integrações</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.31s" fill="freeze"/>
+      <line x1="0" y1="174" x2="1000" y2="174" stroke="#12171e"/>
+      <text x="3" y="206" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">DADOS</text>
+      <text x="233" y="206" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">MySQL · Modelagem · Pandas · Matplotlib</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.39s" fill="freeze"/>
+      <line x1="0" y1="228" x2="1000" y2="228" stroke="#12171e"/>
+      <text x="3" y="260" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">INFRA &amp; DEVOPS</text>
+      <text x="233" y="260" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Linux · VPS · Nginx · Deploy · GitHub Actions</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.47s" fill="freeze"/>
+      <line x1="0" y1="282" x2="1000" y2="282" stroke="#12171e"/>
+      <text x="3" y="314" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">IA &amp; AUTOMAÇÃO</text>
+      <text x="233" y="314" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">n8n · Agentes de IA · Azure AI · Workflows</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.55s" fill="freeze"/>
+      <line x1="0" y1="336" x2="1000" y2="336" stroke="#12171e"/>
+      <text x="3" y="368" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">FRONT-END</text>
+      <text x="233" y="368" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Next.js · React · HTML/CSS · Design System</text>
+    </g>
+  <line x1="0" y1="392" x2="1000" y2="392" stroke="#12171e"/>
+</svg>
