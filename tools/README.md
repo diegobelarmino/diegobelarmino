@@ -22,9 +22,11 @@ verdade e este repositório apenas renderiza.
 | --- | --- |
 | `banner.svg` | topo do README, linkando para o site |
 | `titulo-*.svg` | títulos de seção |
-| `pilares.svg` | as seis frentes de trabalho |
+| `pilares.svg` | as oito frentes de trabalho |
 | `arquitetura.svg` | stack em camadas, da experiência à segurança |
+| `seguranca.svg` | controles de segurança em profundidade |
 | `processo.svg` | fluxo de entrega |
+| `formacao.svg` | o que está em formação (Swift/iOS) |
 | `stack.svg` | tabela completa de stack |
 | `projeto-*.svg` | um card por projeto |
 

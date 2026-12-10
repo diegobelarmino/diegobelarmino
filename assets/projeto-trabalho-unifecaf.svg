@@ -18,15 +18,15 @@
   <text x="26" y="88" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3ee8c4" letter-spacing="1.6">APLICAÇÃO WEB</text>
 
   <text x="26" y="114" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a94a3">Gestão de qualidade e armazenamento de peças: cadastro,</text>
-  <text x="26" y="133" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a94a3">inspeção e painel de relatório por motivo de reprovação,</text>
-  <text x="26" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a94a3">com autenticação e MySQL por trás.</text>
+  <text x="26" y="133" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a94a3">inspeção e relatório por motivo de reprovação, com JWT,</text>
+  <text x="26" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a94a3">bcrypt, CSP e MySQL por trás.</text>
   
       <rect x="26" y="212" width="51" height="22" rx="11" fill="none" stroke="#1b222c"/>
       <text x="51.5" y="227" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#8a94a3" letter-spacing="0.8">FLASK</text>
       <rect x="85" y="212" width="51" height="22" rx="11" fill="none" stroke="#1b222c"/>
       <text x="110.5" y="227" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#8a94a3" letter-spacing="0.8">MYSQL</text>
-      <rect x="144" y="212" width="38" height="22" rx="11" fill="none" stroke="#1b222c"/>
-      <text x="163" y="227" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#8a94a3" letter-spacing="0.8">WEB</text>
+      <rect x="144" y="212" width="75" height="22" rx="11" fill="none" stroke="#1b222c"/>
+      <text x="181.5" y="227" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#8a94a3" letter-spacing="0.8">SEGURANÇA</text>
 
   <text x="26" y="254" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#5b6673" letter-spacing="1.2">CONCLUÍDO</text>
 </svg>

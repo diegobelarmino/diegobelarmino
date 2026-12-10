@@ -8,19 +8,23 @@
 
 Desenvolvedor full stack e analista de sistemas com **10+ anos** de código em produção. Atuo na área de Tecnologia da Informação da **Prefeitura Municipal de Catanduva** e sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
 
-Trabalho as duas pontas: interfaces em **Next.js e React** na frente, **APIs em Python/Flask e Node.js** no back, **MySQL e PostgreSQL** no dado e **Linux/Nginx** no deploy. A infraestrutura vai junto — **Docker, Kubernetes, CI/CD e observabilidade** — porque sistema que não fica de pé não é sistema.
+Trabalho as duas pontas com profundidade: no **front-end**, Next.js, React e TypeScript com componentes, estados de loading e erro, acessibilidade e PWA; no **back-end**, Flask, FastAPI e Node.js com APIs REST, contrato, autenticação JWT, autorização, webhooks e integrações; no **dado**, MySQL, PostgreSQL e Redis com modelagem, índices e consultas de produção.
 
-Nos últimos anos o foco virou **automação com IA** (n8n, agentes e LLMs) e **segurança de verdade**: hardening, OWASP, gestão de segredos e LGPD. Um responsável do diagnóstico ao monitoramento.
+Opero a entrega inteira: **Docker e Kubernetes**, **GitHub Actions e CI/CD**, Linux, Nginx, healthchecks e observabilidade. E trato **segurança como requisito** — JWT de acesso curto com refresh, bcrypt, rate limiting, CSP, HSTS, cookies HttpOnly/Secure/SameSite, TLS, OWASP Top 10, segredos fora do repositório, LGPD, backup e auditoria.
+
+Nos últimos anos o foco também virou **IA e automação** (n8n, agentes, LLMs, RAG, Azure AI) e, agora, **mobile**: curso de apps iOS com **Swift, SwiftUI e Xcode**, com o mesmo rigor de contrato, estado e teste.
 
 ```python
 diego = {
     "papel": "Senior Full Stack Engineer & Systems Analyst",
-    "front": ["Next.js", "React", "TypeScript"],
-    "back": ["Python", "Flask", "Node.js", "APIs REST"],
-    "dados": ["MySQL", "PostgreSQL", "Redis", "Pandas"],
-    "ia": ["n8n", "agentes de IA", "LLMs", "RAG", "Azure AI"],
+    "front": ["Next.js", "React", "TypeScript", "HTML/CSS", "PWA"],
+    "back": ["Python", "Flask", "FastAPI", "Node.js", "APIs REST"],
+    "mobile": ["Swift", "SwiftUI", "Xcode", "iOS"],  # em formação
+    "dados": ["MySQL", "PostgreSQL", "Redis", "Pandas", "Scikit-Learn"],
+    "ia": ["n8n", "agentes de IA", "LLMs", "RAG", "Azure AI", "MCP"],
     "infra": ["Docker", "Kubernetes", "Linux", "Nginx", "CI/CD"],
-    "seguranca": ["OWASP", "hardening", "segredos", "LGPD", "backups"],
+    "seguranca": ["JWT", "bcrypt", "OWASP", "CSP", "HSTS", "TLS", "LGPD"],
+    "qualidade": ["pytest", "node:test", "Ruff", "observabilidade"],
     "onde": "Catanduva, SP · remoto",
     "empresa": "Actus Sistemas",
     "sitio": "https://diegobelarmino.github.io",
@@ -59,6 +63,16 @@ Do clique ao container: cada camada tem dono, teste e plano de volta. Segurança
 
 </div>
 
+[![Segurança](assets/titulo-seguranca.svg)](https://diegobelarmino.github.io/#seguranca)
+
+Segurança em profundidade: identidade, aplicação, API, infraestrutura e monitoramento. Cada camada tem controle próprio — e nenhum deles sozinho carrega o sistema.
+
+<div align="center">
+
+![Segurança em profundidade](assets/seguranca.svg)
+
+</div>
+
 [![Processo](assets/titulo-processo.svg)](https://diegobelarmino.github.io/#contato)
 
 <div align="center">
@@ -84,7 +98,23 @@ Do clique ao container: cada camada tem dono, teste e plano de volta. Segurança
   <td width="50%" align="center"><a href="https://github.com/diegobelarmino/eda-netflix-top10"><img src="assets/projeto-eda-netflix-top10.svg" alt="Netflix EDA — análise reprodutível" width="440"></a></td>
   <td width="50%" align="center"><a href="https://github.com/diegobelarmino/trabalho-unifecaf"><img src="assets/projeto-trabalho-unifecaf.svg" alt="Qualidade — aplicação web" width="440"></a></td>
 </tr>
+<tr>
+  <td width="50%" align="center"><a href="https://github.com/diegobelarmino/ml-aluguel"><img src="assets/projeto-ml-aluguel.svg" alt="Aluguel — regressão múltipla" width="440"></a></td>
+  <td width="50%" align="center"><a href="https://github.com/diegobelarmino/ml-irrigacao"><img src="assets/projeto-ml-irrigacao.svg" alt="Irrigação — regressão e resíduos" width="440"></a></td>
+</tr>
+<tr>
+  <td width="50%" align="center"><a href="https://github.com/diegobelarmino/regressao-polinomial-vendas"><img src="assets/projeto-regressao-polinomial-vendas.svg" alt="Receita — API, Streamlit e Docker" width="440"></a></td>
+  <td width="50%" align="center"><a href="https://github.com/diegobelarmino/estatistica-para-devs"><img src="assets/projeto-estatistica-para-devs.svg" alt="Estatística — Pandas e Matplotlib" width="440"></a></td>
+</tr>
 </table>
+
+</div>
+
+[![Em formação](assets/titulo-formacao.svg)](https://diegobelarmino.github.io/#formacao)
+
+<div align="center">
+
+![Em formação: apps iOS com Swift](assets/formacao.svg)
 
 </div>
 

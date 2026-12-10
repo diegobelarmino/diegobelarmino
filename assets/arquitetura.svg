@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-label="Arquitetura em camadas: experiência, aplicação, dados, plataforma e segurança">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="538" viewBox="0 0 1000 538" role="img" aria-label="Arquitetura em camadas: experiência, aplicação, dados, plataforma e segurança">
   <title>Arquitetura em camadas</title>
-  <rect width="1000" height="460" fill="#08090c"/>
+  <rect width="1000" height="538" fill="#08090c"/>
   <text x="3" y="28" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.8">CAMADA</text>
   <text x="182" y="28" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.8">TECNOLOGIAS</text>
   
@@ -15,85 +15,110 @@
       <text x="217" y="86" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">NEXT.JS</text>
       <rect x="260" y="68" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
       <text x="288.5" y="86" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">REACT</text>
-      <rect x="325" y="68" width="44" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="347" y="86" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">PWA</text>
-      <rect x="377" y="68" width="110" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="432" y="86" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">DESIGN SYSTEM</text>
+      <rect x="325" y="68" width="90" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="370" y="86" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">TYPESCRIPT</text>
+      <rect x="423" y="68" width="44" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="445" y="86" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">PWA</text>
+      <rect x="475" y="68" width="110" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="530" y="86" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">DESIGN SYSTEM</text>
       <path d="M166 115 v12" stroke="#c8f751" stroke-width="1" opacity="0.35"/>
     </g>
     <g>
       <rect x="0.5" y="128.5" width="999" height="63" rx="8" fill="#0b0e13" stroke="#1b222c"/>
       <rect x="0" y="142" width="3" height="36" fill="#3ee8c4"/>
-      <text x="20" y="158" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">APLICAÇÃO</text>
+      <text x="20" y="158" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">MOBILE · EM FORMAÇÃO</text>
       <text x="20" y="175" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.4" fill="#5b6673" letter-spacing="1.2">L01</text>
       <line x1="168" y1="140" x2="168" y2="180" stroke="#12171e"/>
       
       <rect x="182" y="146" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="210.5" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">FLASK</text>
+      <text x="210.5" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">SWIFT</text>
       <rect x="247" y="146" width="70" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="282" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">NODE.JS</text>
-      <rect x="325" y="146" width="83" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="366.5" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">APIS REST</text>
-      <rect x="416" y="146" width="77" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="454.5" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">WEBHOOKS</text>
-      <rect x="501" y="146" width="44" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="523" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">N8N</text>
+      <text x="282" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">SWIFTUI</text>
+      <rect x="325" y="146" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="353.5" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">XCODE</text>
+      <rect x="390" y="146" width="44" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="412" y="164" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">IOS</text>
       <path d="M166 193 v12" stroke="#c8f751" stroke-width="1" opacity="0.35"/>
     </g>
     <g>
       <rect x="0.5" y="206.5" width="999" height="63" rx="8" fill="#0b0e13" stroke="#1b222c"/>
       <rect x="0" y="220" width="3" height="36" fill="#3ee8c4"/>
-      <text x="20" y="236" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">DADOS</text>
+      <text x="20" y="236" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">APLICAÇÃO</text>
       <text x="20" y="253" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.4" fill="#5b6673" letter-spacing="1.2">L02</text>
       <line x1="168" y1="218" x2="168" y2="258" stroke="#12171e"/>
       
       <rect x="182" y="224" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="210.5" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">MYSQL</text>
-      <rect x="247" y="224" width="90" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="292" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">POSTGRESQL</text>
-      <rect x="345" y="224" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="373.5" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">REDIS</text>
-      <rect x="410" y="224" width="64" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="442" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">PANDAS</text>
+      <text x="210.5" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">FLASK</text>
+      <rect x="247" y="224" width="70" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="282" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">FASTAPI</text>
+      <rect x="325" y="224" width="70" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="360" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">NODE.JS</text>
+      <rect x="403" y="224" width="83" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="444.5" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">APIS REST</text>
+      <rect x="494" y="224" width="77" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="532.5" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">WEBHOOKS</text>
+      <rect x="579" y="224" width="44" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="601" y="242" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">N8N</text>
       <path d="M166 271 v12" stroke="#c8f751" stroke-width="1" opacity="0.35"/>
     </g>
     <g>
       <rect x="0.5" y="284.5" width="999" height="63" rx="8" fill="#0b0e13" stroke="#1b222c"/>
       <rect x="0" y="298" width="3" height="36" fill="#3ee8c4"/>
-      <text x="20" y="314" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">PLATAFORMA</text>
+      <text x="20" y="314" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">DADOS</text>
       <text x="20" y="331" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.4" fill="#5b6673" letter-spacing="1.2">L03</text>
       <line x1="168" y1="296" x2="168" y2="336" stroke="#12171e"/>
       
-      <rect x="182" y="302" width="64" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="214" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">DOCKER</text>
-      <rect x="254" y="302" width="90" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="299" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">KUBERNETES</text>
-      <rect x="352" y="302" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="380.5" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">LINUX</text>
-      <rect x="417" y="302" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="445.5" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">NGINX</text>
-      <rect x="482" y="302" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="510.5" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">CI/CD</text>
+      <rect x="182" y="302" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="210.5" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">MYSQL</text>
+      <rect x="247" y="302" width="90" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="292" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">POSTGRESQL</text>
+      <rect x="345" y="302" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="373.5" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">REDIS</text>
+      <rect x="410" y="302" width="83" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="451.5" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">MODELAGEM</text>
+      <rect x="501" y="302" width="64" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="533" y="320" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">PANDAS</text>
       <path d="M166 349 v12" stroke="#c8f751" stroke-width="1" opacity="0.35"/>
     </g>
     <g>
       <rect x="0.5" y="362.5" width="999" height="63" rx="8" fill="#0b0e13" stroke="#1b222c"/>
       <rect x="0" y="376" width="3" height="36" fill="#3ee8c4"/>
-      <text x="20" y="392" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">SEGURANÇA</text>
+      <text x="20" y="392" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">PLATAFORMA</text>
       <text x="20" y="409" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.4" fill="#5b6673" letter-spacing="1.2">L04</text>
       <line x1="168" y1="374" x2="168" y2="414" stroke="#12171e"/>
       
-      <rect x="182" y="380" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="210.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">OWASP</text>
-      <rect x="247" y="380" width="83" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="288.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">HARDENING</text>
-      <rect x="338" y="380" width="77" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="376.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">SEGREDOS</text>
-      <rect x="423" y="380" width="50" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="448" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">LGPD</text>
-      <rect x="481" y="380" width="70" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
-      <text x="516" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">BACKUPS</text>
+      <rect x="182" y="380" width="64" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="214" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">DOCKER</text>
+      <rect x="254" y="380" width="90" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="299" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">KUBERNETES</text>
+      <rect x="352" y="380" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="380.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">LINUX</text>
+      <rect x="417" y="380" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="445.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">NGINX</text>
+      <rect x="482" y="380" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="510.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">CI/CD</text>
+      <path d="M166 427 v12" stroke="#c8f751" stroke-width="1" opacity="0.35"/>
+    </g>
+    <g>
+      <rect x="0.5" y="440.5" width="999" height="63" rx="8" fill="#0b0e13" stroke="#1b222c"/>
+      <rect x="0" y="454" width="3" height="36" fill="#3ee8c4"/>
+      <text x="20" y="470" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#c8f751" letter-spacing="1.6">SEGURANÇA</text>
+      <text x="20" y="487" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.4" fill="#5b6673" letter-spacing="1.2">L05</text>
+      <line x1="168" y1="452" x2="168" y2="492" stroke="#12171e"/>
+      
+      <rect x="182" y="458" width="57" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="210.5" y="476" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">OWASP</text>
+      <rect x="247" y="458" width="44" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="269" y="476" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">JWT</text>
+      <rect x="299" y="458" width="44" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="321" y="476" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">TLS</text>
+      <rect x="351" y="458" width="83" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="392.5" y="476" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">HARDENING</text>
+      <rect x="442" y="458" width="77" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="480.5" y="476" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">SEGREDOS</text>
+      <rect x="527" y="458" width="50" height="28" rx="6" fill="#08090c" stroke="#1b222c"/>
+      <text x="552" y="476" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.6" fill="#8a94a3" letter-spacing="0.6">LGPD</text>
       
     </g>
-  <text x="3" y="452" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#5b6673" letter-spacing="1.2">SEGURANÇA ATRAVESSA TODAS AS CAMADAS · NÃO É UMA ETAPA NO FIM</text>
+  <text x="3" y="530" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#5b6673" letter-spacing="1.2">SEGURANÇA ATRAVESSA TODAS AS CAMADAS · NÃO É UMA ETAPA NO FIM</text>
 </svg>

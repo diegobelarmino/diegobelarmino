@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="512" viewBox="0 0 1000 512" role="img" aria-label="Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-label="Stack">
   <title>Stack</title>
-  <rect width="1000" height="512" fill="#08090c"/>
+  <rect width="1000" height="620" fill="#08090c"/>
   <text x="3" y="26" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.8">CAMADA</text>
   <text x="233" y="26" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.8">FERRAMENTAS</text>
   
@@ -12,37 +12,47 @@
     <g>
       <line x1="0" y1="120" x2="1000" y2="120" stroke="#12171e"/>
       <text x="3" y="152" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">FRONT-END</text>
-      <text x="233" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Next.js · React · HTML/CSS · Design System · PWA</text>
+      <text x="233" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Next.js · React · TypeScript · HTML/CSS · Design System · PWA · Acessibilidade</text>
     </g>
     <g>
       <line x1="0" y1="174" x2="1000" y2="174" stroke="#12171e"/>
       <text x="3" y="206" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">BACKEND</text>
-      <text x="233" y="206" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Flask · Node.js · APIs REST · Autenticação · Webhooks · Integrações</text>
+      <text x="233" y="206" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Flask · FastAPI · Node.js · APIs REST · OpenAPI/Swagger · JWT · Webhooks · Integrações</text>
     </g>
     <g>
       <line x1="0" y1="228" x2="1000" y2="228" stroke="#12171e"/>
-      <text x="3" y="260" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">DADOS &amp; ML</text>
-      <text x="233" y="260" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">MySQL · PostgreSQL · Redis · Modelagem · Pandas · Scikit-Learn · Matplotlib</text>
+      <text x="3" y="260" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">MOBILE · EM FORMAÇÃO</text>
+      <text x="233" y="260" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Swift · SwiftUI · Xcode · iOS</text>
     </g>
     <g>
       <line x1="0" y1="282" x2="1000" y2="282" stroke="#12171e"/>
-      <text x="3" y="314" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">IA &amp; AUTOMAÇÃO</text>
-      <text x="233" y="314" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">n8n · Agentes de IA · LLMs · RAG · Azure AI · MCP · Workflows</text>
+      <text x="3" y="314" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">DADOS &amp; ML</text>
+      <text x="233" y="314" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">MySQL · PostgreSQL · Redis · Modelagem · Índices · Pandas · Scikit-Learn · Matplotlib</text>
     </g>
     <g>
       <line x1="0" y1="336" x2="1000" y2="336" stroke="#12171e"/>
-      <text x="3" y="368" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">DEVOPS &amp; CLOUD</text>
-      <text x="233" y="368" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Docker · Kubernetes · GitHub Actions · CI/CD · Linux · VPS · Nginx · systemd</text>
+      <text x="3" y="368" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">IA &amp; AUTOMAÇÃO</text>
+      <text x="233" y="368" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">n8n · Agentes de IA · LLMs · RAG · Azure AI · MCP · Workflows</text>
     </g>
     <g>
       <line x1="0" y1="390" x2="1000" y2="390" stroke="#12171e"/>
-      <text x="3" y="422" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">SEGURANÇA</text>
-      <text x="233" y="422" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Cibersegurança · OWASP Top 10 · Hardening · Gestão de segredos · LGPD · Backups</text>
+      <text x="3" y="422" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">DEVOPS &amp; CLOUD</text>
+      <text x="233" y="422" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Docker · Docker Compose · Kubernetes · GitHub Actions · CI/CD · Linux · VPS · Nginx · systemd · Healthchecks</text>
     </g>
     <g>
       <line x1="0" y1="444" x2="1000" y2="444" stroke="#12171e"/>
-      <text x="3" y="476" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">ENGENHARIA</text>
-      <text x="233" y="476" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">Testes automatizados · Code review · Observabilidade · Documentação · Auditoria</text>
+      <text x="3" y="476" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">SEGURANÇA</text>
+      <text x="233" y="476" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">OWASP Top 10 · JWT · bcrypt · Rate limiting · CSP · HSTS · TLS · Hardening · Segredos · LGPD · Backups · Auditoria</text>
     </g>
-  <line x1="0" y1="500" x2="1000" y2="500" stroke="#12171e"/>
+    <g>
+      <line x1="0" y1="498" x2="1000" y2="498" stroke="#12171e"/>
+      <text x="3" y="530" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">QUALIDADE</text>
+      <text x="233" y="530" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">pytest · node:test · Ruff · Testes automatizados · Code review · Observabilidade · Documentação</text>
+    </g>
+    <g>
+      <line x1="0" y1="552" x2="1000" y2="552" stroke="#12171e"/>
+      <text x="3" y="584" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c8f751" letter-spacing="1.8">PUBLICAÇÃO</text>
+      <text x="233" y="584" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8a94a3">PyPI · Trusted Publishing · npm · provenance · Versionamento semântico · CHANGELOG · Auditoria de repositório</text>
+    </g>
+  <line x1="0" y1="608" x2="1000" y2="608" stroke="#12171e"/>
 </svg>

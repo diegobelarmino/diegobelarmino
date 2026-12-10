@@ -50,32 +50,32 @@
     <g opacity="0">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.25;1" calcMode="discrete" dur="16s" begin="0s" repeatCount="indefinite"/>
       <text x="48" y="330" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.9" fill="#e9edf2"
-        letter-spacing="0.4">CONSTRUO PRODUTOS FULL STACK COM NEXT.JS E PYTHON</text>
-      <rect x="402" y="319" width="7" height="13" fill="#c8f751">
+        letter-spacing="0.4">CONSTRUO PRODUTOS FULL STACK COM NEXT.JS, PYTHON E NODE</text>
+      <rect x="445" y="319" width="7" height="13" fill="#c8f751">
         <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
       </rect>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.25;1" calcMode="discrete" dur="16s" begin="4s" repeatCount="indefinite"/>
       <text x="48" y="330" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.9" fill="#e9edf2"
-        letter-spacing="0.4">CONTAINERIZO E ORQUESTRO COM DOCKER E KUBERNETES</text>
-      <rect x="395" y="319" width="7" height="13" fill="#c8f751">
+        letter-spacing="0.4">OPERO DOCKER, KUBERNETES E CI/CD EM PRODUÇÃO</text>
+      <rect x="367" y="319" width="7" height="13" fill="#c8f751">
         <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
       </rect>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.25;1" calcMode="discrete" dur="16s" begin="8s" repeatCount="indefinite"/>
       <text x="48" y="330" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.9" fill="#e9edf2"
-        letter-spacing="0.4">AUTOMATIZO OPERAÇÕES COM AGENTES DE IA E LLMS</text>
-      <rect x="374" y="319" width="7" height="13" fill="#c8f751">
+        letter-spacing="0.4">APLICO SEGURANÇA: JWT, OWASP, CSP, LGPD E HARDENING</text>
+      <rect x="417" y="319" width="7" height="13" fill="#c8f751">
         <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
       </rect>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.25;1" calcMode="discrete" dur="16s" begin="12s" repeatCount="indefinite"/>
       <text x="48" y="330" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.9" fill="#e9edf2"
-        letter-spacing="0.4">ENDUREÇO AMBIENTES COM FOCO EM CIBERSEGURANÇA</text>
-      <rect x="374" y="319" width="7" height="13" fill="#c8f751">
+        letter-spacing="0.4">AUTOMATIZO COM IA E ESTUDO APPS EM SWIFT</text>
+      <rect x="338" y="319" width="7" height="13" fill="#c8f751">
         <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
       </rect>
     </g>
@@ -92,10 +92,10 @@
       <text x="672" y="176" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#3ee8c4" letter-spacing="0.3">$ whoami</text>
       <text x="672" y="196" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">diego belarmino</text>
       <text x="672" y="216" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#3ee8c4" letter-spacing="0.3">$ cat stack.txt</text>
-      <text x="672" y="236" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">next.js · react · python · node</text>
-      <text x="672" y="256" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">mysql · postgres · redis · n8n</text>
+      <text x="672" y="236" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">next.js · react · ts · python</text>
+      <text x="672" y="256" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">flask · fastapi · node · postgres</text>
       <text x="672" y="276" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#3ee8c4" letter-spacing="0.3">$ docker ps</text>
-      <text x="672" y="296" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">nginx · k8s · linux · ci/cd</text>
+      <text x="672" y="296" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">k8s · nginx · linux · ci/cd</text>
       <line x1="672" y1="304" x2="928" y2="304" stroke="#12171e"/>
       <text x="672" y="322" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">● prefeitura de catanduva</text>
       <text x="928" y="322" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#c8f751" letter-spacing="0.3">active</text>
@@ -111,7 +111,7 @@
     <text x="280" y="386" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#5b6673" letter-spacing="1.3">CERTIFICAÇÕES EM 2026</text>
     <text x="280" y="420" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="26" fill="#c8f751" letter-spacing="-0.4">4</text><line x1="492" y1="374" x2="492" y2="424" stroke="#12171e" stroke-width="1"/>
     <text x="512" y="386" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#5b6673" letter-spacing="1.3">PROJETOS EM DESTAQUE</text>
-    <text x="512" y="420" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="26" fill="#c8f751" letter-spacing="-0.4">6</text><line x1="724" y1="374" x2="724" y2="424" stroke="#12171e" stroke-width="1"/>
+    <text x="512" y="420" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="26" fill="#c8f751" letter-spacing="-0.4">10</text><line x1="724" y1="374" x2="724" y2="424" stroke="#12171e" stroke-width="1"/>
     <text x="744" y="386" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#5b6673" letter-spacing="1.3">EMPRESA FUNDADA</text>
     <text x="744" y="420" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="26" fill="#c8f751" letter-spacing="-0.4">1</text>
 

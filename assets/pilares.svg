@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="536" viewBox="0 0 1000 536" role="img" aria-label="Vertentes de trabalho">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-label="Vertentes de trabalho">
   <title>Vertentes de trabalho</title>
-  <rect width="1000" height="536" fill="#08090c"/>
+  <rect width="1000" height="720" fill="#08090c"/>
   
     <g>
       <rect x="0.5" y="0.5" width="487" height="167" rx="10" fill="#0b0e13" stroke="#1b222c"/>
@@ -11,8 +11,8 @@
       <text x="24" y="54" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">PRODUTO DE PONTA A PONTA</text>
 
       <text x="24" y="82" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Do layout ao banco: interfaces em Next.js e React, APIs em</text>
-      <text x="24" y="98" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Python e Node.js, modelagem e integração. Um responsável só,</text>
-      <text x="24" y="114" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">sem handoff quebrado.</text>
+      <text x="24" y="98" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Python e Node.js, autenticação, integrações e deploy. Um</text>
+      <text x="24" y="114" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">responsável só, sem handoff quebrado.</text>
       
       <rect x="24" y="128" width="61" height="20" rx="10" fill="none" stroke="#1b222c"/>
       <text x="54.5" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">NEXT.JS</text>
@@ -28,103 +28,145 @@
       <rect x="504" y="16" width="3" height="136" fill="#c8f751"/>
 
       <text x="970" y="30" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">02</text>
-      <text x="528" y="36" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">IA &amp; AUTOMAÇÃO</text>
-      <text x="528" y="54" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">PROCESSO QUE RODA SOZINHO</text>
+      <text x="528" y="36" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">FRONT-END</text>
+      <text x="528" y="54" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">INTERFACE QUE AGUENTA PRODUÇÃO</text>
 
-      <text x="528" y="82" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Agentes, LLMs e n8n integrados aos sistemas da empresa.</text>
-      <text x="528" y="98" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Atendimento, leitura de documentos e rotinas que deixam de ser</text>
-      <text x="528" y="114" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">trabalho manual.</text>
+      <text x="528" y="82" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">TypeScript, componentes, estados de loading e erro,</text>
+      <text x="528" y="98" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">acessibilidade, responsividade e PWA. A tela é parte do</text>
+      <text x="528" y="114" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">contrato, não enfeite.</text>
       
-      <rect x="528" y="128" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="547" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">N8N</text>
-      <rect x="573" y="128" width="61" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="603.5" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">AGENTES</text>
-      <rect x="641" y="128" width="44" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="663" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">LLMS</text>
-      <rect x="692" y="128" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="711" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">RAG</text>
+      <rect x="528" y="128" width="79" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="567.5" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">TYPESCRIPT</text>
+      <rect x="614" y="128" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="639" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">REACT</text>
+      <rect x="671" y="128" width="61" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="701.5" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">NEXT.JS</text>
+      <rect x="739" y="128" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="758" y="142" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">PWA</text>
     </g>
     <g>
       <rect x="0.5" y="184.5" width="487" height="167" rx="10" fill="#0b0e13" stroke="#1b222c"/>
       <rect x="0" y="200" width="3" height="136" fill="#c8f751"/>
 
       <text x="466" y="214" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">03</text>
-      <text x="24" y="220" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">DEVOPS &amp; CLOUD</text>
-      <text x="24" y="238" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">ENTREGA COM PREVISIBILIDADE</text>
+      <text x="24" y="220" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">BACKEND &amp; APIS</text>
+      <text x="24" y="238" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">SERVIÇO PREVISÍVEL</text>
 
-      <text x="24" y="266" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Docker e Kubernetes no empacotamento, CI/CD no GitHub Actions,</text>
-      <text x="24" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Linux e Nginx na operação. Deploy repetível, rollback sem</text>
-      <text x="24" y="298" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">drama.</text>
+      <text x="24" y="266" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">APIs REST com contrato, validação, autenticação JWT,</text>
+      <text x="24" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">autorização, paginação, idempotência e integrações via</text>
+      <text x="24" y="298" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">webhook.</text>
       
-      <rect x="24" y="312" width="55" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="51.5" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">DOCKER</text>
-      <rect x="86" y="312" width="79" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="125.5" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">KUBERNETES</text>
-      <rect x="172" y="312" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="197" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">CI/CD</text>
-      <rect x="229" y="312" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="254" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">LINUX</text>
+      <rect x="24" y="312" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="49" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">FLASK</text>
+      <rect x="81" y="312" width="61" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="111.5" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">FASTAPI</text>
+      <rect x="149" y="312" width="61" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="179.5" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">NODE.JS</text>
+      <rect x="217" y="312" width="44" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="239" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">REST</text>
     </g>
     <g>
       <rect x="504.5" y="184.5" width="487" height="167" rx="10" fill="#0b0e13" stroke="#1b222c"/>
       <rect x="504" y="200" width="3" height="136" fill="#c8f751"/>
 
       <text x="970" y="214" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">04</text>
-      <text x="528" y="220" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">CIBERSEGURANÇA</text>
-      <text x="528" y="238" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">SISTEMA QUE SE DEFENDE</text>
+      <text x="528" y="220" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">IA &amp; AUTOMAÇÃO</text>
+      <text x="528" y="238" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">PROCESSO QUE RODA SOZINHO</text>
 
-      <text x="528" y="266" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Hardening de servidor, OWASP Top 10, gestão de segredos,</text>
-      <text x="528" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">princípio do menor privilégio e conformidade com a LGPD.</text>
+      <text x="528" y="266" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Agentes, LLMs e n8n integrados aos sistemas. Atendimento,</text>
+      <text x="528" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">leitura de documentos, RAG e rotinas que deixam de ser</text>
+      <text x="528" y="298" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">manuais.</text>
       
-      <rect x="528" y="312" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="553" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">OWASP</text>
-      <rect x="585" y="312" width="73" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="621.5" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">HARDENING</text>
-      <rect x="665" y="312" width="44" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="687" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">LGPD</text>
-      <rect x="716" y="312" width="67" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="749.5" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">SEGREDOS</text>
+      <rect x="528" y="312" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="547" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">N8N</text>
+      <rect x="573" y="312" width="44" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="595" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">LLMS</text>
+      <rect x="624" y="312" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="643" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">RAG</text>
+      <rect x="669" y="312" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="688" y="326" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">MCP</text>
     </g>
     <g>
       <rect x="0.5" y="368.5" width="487" height="167" rx="10" fill="#0b0e13" stroke="#1b222c"/>
       <rect x="0" y="384" width="3" height="136" fill="#c8f751"/>
 
       <text x="466" y="398" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">05</text>
-      <text x="24" y="404" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">DADOS &amp; ML</text>
-      <text x="24" y="422" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">DECISÃO COM EVIDÊNCIA</text>
+      <text x="24" y="404" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">DEVOPS &amp; CLOUD</text>
+      <text x="24" y="422" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">ENTREGA COM PREVISIBILIDADE</text>
 
-      <text x="24" y="450" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Modelagem relacional, ETL e análise com Pandas e Scikit-Learn.</text>
-      <text x="24" y="466" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Métrica honesta, baseline comparado e limite do modelo</text>
-      <text x="24" y="482" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">explicado.</text>
+      <text x="24" y="450" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Docker e Kubernetes no empacotamento, CI/CD no GitHub Actions,</text>
+      <text x="24" y="466" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Linux e Nginx na operação. Deploy repetível e rollback sem</text>
+      <text x="24" y="482" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">drama.</text>
       
-      <rect x="24" y="496" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="49" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">MYSQL</text>
-      <rect x="81" y="496" width="79" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="120.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">POSTGRESQL</text>
-      <rect x="167" y="496" width="55" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="194.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">PANDAS</text>
-      <rect x="229" y="496" width="91" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="274.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">SCIKIT-LEARN</text>
+      <rect x="24" y="496" width="55" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="51.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">DOCKER</text>
+      <rect x="86" y="496" width="79" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="125.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">KUBERNETES</text>
+      <rect x="172" y="496" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="197" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">CI/CD</text>
+      <rect x="229" y="496" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="254" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">LINUX</text>
     </g>
     <g>
       <rect x="504.5" y="368.5" width="487" height="167" rx="10" fill="#0b0e13" stroke="#1b222c"/>
       <rect x="504" y="384" width="3" height="136" fill="#c8f751"/>
 
       <text x="970" y="398" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">06</text>
-      <text x="528" y="404" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">SISTEMAS CRÍTICOS</text>
-      <text x="528" y="422" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">SOFTWARE QUE NÃO PODE CAIR</text>
+      <text x="528" y="404" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">CIBERSEGURANÇA</text>
+      <text x="528" y="422" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">SISTEMA QUE SE DEFENDE</text>
 
-      <text x="528" y="450" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Sistemas municipais e corporativos com autenticação,</text>
-      <text x="528" y="466" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">integrações, backup e monitoramento. Disponibilidade é</text>
-      <text x="528" y="482" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">requisito, não sorte.</text>
+      <text x="528" y="450" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">JWT access/refresh, bcrypt, rate limit, CSP, HSTS, TLS, OWASP</text>
+      <text x="528" y="466" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Top 10, gestão de segredos, LGPD e backups.</text>
       
-      <rect x="528" y="496" width="55" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="555.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">UPTIME</text>
-      <rect x="590" y="496" width="85" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="632.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">INTEGRAÇÕES</text>
-      <rect x="682" y="496" width="55" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="709.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">BACKUP</text>
-      <rect x="744" y="496" width="109" height="20" rx="10" fill="none" stroke="#1b222c"/>
-      <text x="798.5" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">OBSERVABILIDADE</text>
+      <rect x="528" y="496" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="553" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">OWASP</text>
+      <rect x="585" y="496" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="604" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">JWT</text>
+      <rect x="630" y="496" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="649" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">CSP</text>
+      <rect x="675" y="496" width="44" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="697" y="510" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">LGPD</text>
+    </g>
+    <g>
+      <rect x="0.5" y="552.5" width="487" height="167" rx="10" fill="#0b0e13" stroke="#1b222c"/>
+      <rect x="0" y="568" width="3" height="136" fill="#c8f751"/>
+
+      <text x="466" y="582" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">07</text>
+      <text x="24" y="588" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">DADOS &amp; ML</text>
+      <text x="24" y="606" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">DECISÃO COM EVIDÊNCIA</text>
+
+      <text x="24" y="634" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Modelagem relacional, ETL e análise com Pandas e Scikit-Learn.</text>
+      <text x="24" y="650" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Métrica honesta, baseline comparado e limite do modelo</text>
+      <text x="24" y="666" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">explicado.</text>
+      
+      <rect x="24" y="680" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="49" y="694" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">MYSQL</text>
+      <rect x="81" y="680" width="79" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="120.5" y="694" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">POSTGRESQL</text>
+      <rect x="167" y="680" width="55" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="194.5" y="694" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">PANDAS</text>
+      <rect x="229" y="680" width="91" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="274.5" y="694" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">SCIKIT-LEARN</text>
+    </g>
+    <g>
+      <rect x="504.5" y="552.5" width="487" height="167" rx="10" fill="#0b0e13" stroke="#1b222c"/>
+      <rect x="504" y="568" width="3" height="136" fill="#c8f751"/>
+
+      <text x="970" y="582" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5b6673" letter-spacing="1.4">08</text>
+      <text x="528" y="588" font-family="'Arial Black', 'Arial Bold', Helvetica, sans-serif" font-size="23" fill="#e9edf2" letter-spacing="-0.4">MOBILE · EM FORMAÇÃO</text>
+      <text x="528" y="606" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#3ee8c4" letter-spacing="1.5">APPS NATIVOS COM SWIFT</text>
+
+      <text x="528" y="634" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Curso de desenvolvimento iOS: Swift, SwiftUI e Xcode.</text>
+      <text x="528" y="650" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">Aplicando o mesmo rigor de estado, contrato e teste do resto</text>
+      <text x="528" y="666" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" fill="#8a94a3">da stack.</text>
+      
+      <rect x="528" y="680" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="553" y="694" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">SWIFT</text>
+      <rect x="585" y="680" width="61" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="615.5" y="694" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">SWIFTUI</text>
+      <rect x="653" y="680" width="50" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="678" y="694" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">XCODE</text>
+      <rect x="710" y="680" width="38" height="20" rx="10" fill="none" stroke="#1b222c"/>
+      <text x="729" y="694" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.6" fill="#8a94a3" letter-spacing="0.6">IOS</text>
     </g>
 </svg>
