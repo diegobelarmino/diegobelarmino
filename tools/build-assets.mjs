@@ -315,179 +315,286 @@ function marqueeStrip() {
 /* ── cobrinha que come a stack ───────────────────────────── */
 function snakeGame() {
   const W = 1000;
-  const H = 300;
-  const T = 24; // duração de um ciclo, em segundos
+  const H = 236;
 
-  const x0 = -60;
-  const x1 = 1060;
-  const rows = [72, 108, 144, 180, 216, 252];
+  /* grade de contribuições: 53 semanas × 7 dias */
+  const CELL = 13;
+  const PITCH = 16;
+  const COLS = 53;
+  const ROWS = 7;
 
-  /* caminho em serpentina: uma linha por stack */
-  const segs = [];
-  let cx = x0;
-  let cy = rows[0];
+  const gridX = 80;
+  const gridY = 84;
+  const gridW = COLS * PITCH - 3;
+  const gridH = ROWS * PITCH - 3;
 
-  rows.forEach((y, i) => {
-    const endX = i % 2 === 0 ? x1 : x0;
-    segs.push({ x1: cx, y1: cy, x2: endX, y2: cy });
-    cx = endX;
-    if (i < rows.length - 1) {
-      segs.push({ x1: cx, y1: cy, x2: cx, y2: rows[i + 1] });
-      cy = rows[i + 1];
-    }
-  });
+  const rowY = (r) => gridY + r * PITCH + CELL / 2;
+  const leftX = gridX + CELL / 2;
+  const rightX = gridX + (COLS - 1) * PITCH + CELL / 2;
 
-  const lengthOf = (s) => Math.hypot(s.x2 - s.x1, s.y2 - s.y1);
-  const total = segs.reduce((acc, s) => acc + lengthOf(s), 0);
-
-  const path =
-    `M ${segs[0].x1} ${segs[0].y1} ` +
-    segs.map((s) => `L ${s.x2} ${s.y2}`).join(" ");
-
-  /* fração do caminho onde a cabeça passa pelo ponto (x, y) */
-  const fracAt = (x, y) => {
-    let acc = 0;
-    for (const s of segs) {
-      if (Math.abs(s.y1 - y) < 0.5 && Math.abs(s.y2 - y) < 0.5) {
-        const lo = Math.min(s.x1, s.x2);
-        const hi = Math.max(s.x1, s.x2);
-        if (x >= lo && x <= hi) {
-          return (acc + Math.abs(x - s.x1)) / total;
-        }
-      }
-      acc += lengthOf(s);
-    }
-    return 1;
+  /* fonte 4×7 desenhada em quadradinhos */
+  const GLYPHS = {
+    A: ["0110", "1001", "1001", "1111", "1001", "1001", "1001"],
+    B: ["1110", "1001", "1001", "1110", "1001", "1001", "1110"],
+    C: ["0111", "1000", "1000", "1000", "1000", "1000", "0111"],
+    D: ["1110", "1001", "1001", "1001", "1001", "1001", "1110"],
+    E: ["1111", "1000", "1000", "1110", "1000", "1000", "1111"],
+    F: ["1111", "1000", "1000", "1110", "1000", "1000", "1000"],
+    G: ["0111", "1000", "1000", "1011", "1001", "1001", "0111"],
+    H: ["1001", "1001", "1001", "1111", "1001", "1001", "1001"],
+    I: ["1110", "0100", "0100", "0100", "0100", "0100", "1110"],
+    J: ["0011", "0010", "0010", "0010", "0010", "1010", "0100"],
+    K: ["1001", "1010", "1010", "1100", "1010", "1010", "1001"],
+    L: ["1000", "1000", "1000", "1000", "1000", "1000", "1111"],
+    M: ["1001", "1111", "1111", "1001", "1001", "1001", "1001"],
+    N: ["1001", "1101", "1101", "1011", "1011", "1001", "1001"],
+    O: ["0110", "1001", "1001", "1001", "1001", "1001", "0110"],
+    P: ["1110", "1001", "1001", "1110", "1000", "1000", "1000"],
+    Q: ["0110", "1001", "1001", "1001", "1011", "0110", "0011"],
+    R: ["1110", "1001", "1001", "1110", "1010", "1010", "1001"],
+    S: ["0111", "1000", "1000", "0110", "0001", "0001", "1110"],
+    T: ["1111", "0100", "0100", "0100", "0100", "0100", "0100"],
+    U: ["1001", "1001", "1001", "1001", "1001", "1001", "0110"],
+    V: ["1001", "1001", "1001", "1001", "1001", "0110", "0110"],
+    W: ["1001", "1001", "1001", "1011", "1111", "1111", "1001"],
+    X: ["1001", "1001", "0110", "0110", "0110", "1001", "1001"],
+    Y: ["1001", "1001", "0110", "0110", "0100", "0100", "0100"],
+    Z: ["1111", "0001", "0010", "0110", "1000", "1000", "1111"],
+    ".": ["0000", "0000", "0000", "0000", "0000", "0110", "0110"],
+    " ": ["0000", "0000", "0000", "0000", "0000", "0000", "0000"],
   };
 
-  /* um nome por linha, na ordem em que a cobrinha passa */
-  const items = [
-    { row: 0, x: 250, label: "NEXT.JS" },
-    { row: 1, x: 790, label: "PYTHON" },
-    { row: 2, x: 320, label: "DOCKER" },
-    { row: 3, x: 730, label: "KUBERNETES" },
-    { row: 4, x: 290, label: "SEGURANÇA" },
-    { row: 5, x: 760, label: "SWIFT" },
-  ].map((it) => ({
-    ...it,
-    y: rows[it.row],
-    f: fracAt(it.x, rows[it.row]),
-  }));
+  /* quadradinhos acesos escrevem o nome, centralizado na grade */
+  const wordCells = (word) => {
+    const width = word.length * 5 - 1;
+    let col = Math.floor((COLS - width) / 2);
+    const cells = [];
 
-  /* cada nome some no instante em que a cabeça chega */
-  const itemSvg = items
-    .map((it) => {
-      const w = Math.round(it.label.length * 8.2 + 26);
-      const fade = Math.min(it.f + 0.014, 0.999);
-
-      return `
-    <g>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;${it.f.toFixed(4)};${fade.toFixed(4)};1"
-        dur="${T}s" repeatCount="indefinite"/>
-      <rect x="${it.x - w / 2}" y="${it.y - 15}" width="${w}" height="30" rx="15" fill="${P.bg2}" stroke="${P.line}"/>
-      <text x="${it.x}" y="${it.y + 4}" text-anchor="middle" font-family="${P.mono}" font-size="11.5"
-        letter-spacing="1.2" fill="${P.muted}">${esc(it.label)}</text>
-    </g>`;
-    })
-    .join("");
-
-  /* estouro no momento da mordida */
-  const bursts = items
-    .map((it) => {
-      const a = it.f.toFixed(4);
-      const b = Math.min(it.f + 0.006, 0.998).toFixed(4);
-      const c = Math.min(it.f + 0.05, 0.999).toFixed(4);
-
-      return `
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;${a};${b};${c};1"
-        dur="${T}s" repeatCount="indefinite"/>
-      <rect x="${it.x - 5}" y="${it.y - 5}" width="10" height="10" fill="${P.accent}"/>
-      <rect x="${it.x - 15}" y="${it.y + 1}" width="5" height="5" fill="${P.accent2}"/>
-      <rect x="${it.x + 10}" y="${it.y + 1}" width="5" height="5" fill="${P.accent2}"/>
-    </g>`;
-    })
-    .join("");
-
-  /* placar: cada número fica visível até a próxima mordida */
-  const scores = Array.from({ length: items.length + 1 }, (_, k) => {
-    const start = k === 0 ? 0 : items[k - 1].f;
-    const isLast = k === items.length;
-    const end = isLast ? 1 : items[k].f;
-    const value = String(k).padStart(3, "0");
-    const s = start.toFixed(4);
-
-    let values;
-    let keyTimes;
-
-    if (k === 0) {
-      values = "1;1;0;0";
-      keyTimes = `0;${end.toFixed(4)};${Math.min(end + 0.004, 0.999).toFixed(4)};1`;
-    } else if (isLast) {
-      values = "0;0;1;1";
-      keyTimes = `0;${s};${s};1`;
-    } else {
-      values = "0;0;1;1;0;0";
-      keyTimes = `0;${s};${s};${end.toFixed(4)};${Math.min(end + 0.004, 0.999).toFixed(4)};1`;
+    for (const ch of word) {
+      const glyph = GLYPHS[ch] ?? GLYPHS[" "];
+      for (let r = 0; r < ROWS; r++) {
+        for (let c = 0; c < 4; c++) {
+          if (glyph[r][c] === "1") cells.push({ c: col + c, r });
+        }
+      }
+      col += 5;
     }
 
-    return `<text x="952" y="40" text-anchor="end" font-family="${P.mono}" font-size="11"
-      letter-spacing="1.6" fill="${P.accent}" opacity="0">
+    return cells;
+  };
+
+  const words = ["NEXT.JS", "PYTHON", "DOCKER", "KUBERNETES", "SWIFT"];
+  const T = 100; /* ciclo completo, em segundos */
+
+  /* caminho único: entra, come um nome linha por linha, sai e volta fora do quadro */
+  const BODY = 26;
+  const LEAD = 240;
+
+  const pathSegs = [];
+  const addSeg = (seg) => pathSegs.push(seg);
+
+  let cx = leftX - LEAD;
+
+  words.forEach((_, k) => {
+    if (k > 0) {
+      const exitY = rowY(ROWS - 1);
+      const underY = H + 48;
+      const backX = -LEAD - 30;
+
+      addSeg({ x1: rightX + LEAD, y1: exitY, x2: rightX + LEAD, y2: underY });
+      addSeg({ x1: rightX + LEAD, y1: underY, x2: backX, y2: underY });
+      addSeg({ x1: backX, y1: underY, x2: backX, y2: rowY(0) });
+      addSeg({ x1: backX, y1: rowY(0), x2: leftX - LEAD, y2: rowY(0) });
+
+      cx = leftX - LEAD;
+    }
+
+    for (let r = 0; r < ROWS; r++) {
+      const endX = r % 2 === 0 ? rightX : leftX;
+      addSeg({ x1: cx, y1: rowY(r), x2: endX, y2: rowY(r), word: k, row: r });
+      cx = endX;
+      if (r < ROWS - 1) {
+        addSeg({ x1: cx, y1: rowY(r), x2: cx, y2: rowY(r + 1) });
+      }
+    }
+
+    addSeg({
+      x1: rightX,
+      y1: rowY(ROWS - 1),
+      x2: rightX + LEAD,
+      y2: rowY(ROWS - 1),
+    });
+
+    cx = rightX + LEAD;
+  });
+
+  /* trecho extra fora do quadro para a cauda sair antes do loop reiniciar */
+  addSeg({
+    x1: rightX + LEAD,
+    y1: rowY(ROWS - 1),
+    x2: rightX + LEAD + 900,
+    y2: rowY(ROWS - 1),
+  });
+
+  const lens = pathSegs.map((s) => Math.hypot(s.x2 - s.x1, s.y2 - s.y1));
+  const prefix = [];
+  let total = 0;
+  lens.forEach((len, i) => {
+    prefix[i] = total;
+    total += len;
+  });
+
+  const perSecond = total / T;
+  const LAG = PITCH / perSecond;
+
+  /* instante em que a cabeça começa a serpentina de cada nome */
+  const wordStart = words.map((_, k) => {
+    const i = pathSegs.findIndex((s) => s.word === k);
+    return prefix[i] / perSecond;
+  });
+
+  /* fração do caminho em que a cabeça passa pelo centro do quadradinho */
+  const fracAt = (word, row, xc) => {
+    const i = pathSegs.findIndex((s) => s.word === word && s.row === row);
+    return (prefix[i] + Math.abs(xc - pathSegs[i].x1)) / total;
+  };
+
+  const path =
+    `M ${pathSegs[0].x1} ${pathSegs[0].y1} ` +
+    pathSegs
+      .slice(1)
+      .map((s) => `L ${s.x2} ${s.y2}`)
+      .join(" ");
+
+  /* níveis de contribuição */
+  const LEVEL = ["#245c36", "#2f7a44", "#3ea757", "#63d97f"];
+  const levelOf = (c, r) => {
+    const h = (c * 5 + r * 11) % 13;
+    return LEVEL[h === 0 ? 0 : h < 3 ? 1 : h < 8 ? 2 : 3];
+  };
+
+  /* cada quadradinho: pinta antes da cobra chegar, some quando ela morde */
+  const cellSvg = words
+    .map((word, k) => {
+      const paintStart = k === 0 ? 0 : Math.max(0, wordStart[k] - 1.2);
+
+      return wordCells(word)
+        .map(({ c, r }) => {
+          const f = fracAt(k, r, gridX + c * PITCH + CELL / 2);
+          const eat = f;
+          const eatEnd = Math.min(eat + 0.06 / T, 0.9999);
+
+          let values;
+          let keyTimes;
+
+          if (k === 0) {
+            values = "1;1;0;0";
+            keyTimes = `0;${eat.toFixed(4)};${eatEnd.toFixed(4)};1`;
+          } else {
+            const paint = (paintStart + c * 0.008) / T;
+            const paintEnd = Math.min(paint + 0.12 / T, eat - 0.001);
+            values = "0;0;1;1;0;0";
+            keyTimes = `0;${paint.toFixed(4)};${paintEnd.toFixed(4)};${eat.toFixed(
+              4
+            )};${eatEnd.toFixed(4)};1`;
+          }
+
+          return `
+    <rect x="${gridX + c * PITCH}" y="${gridY + r * PITCH}" width="${CELL}" height="${CELL}"
+      rx="2.6" fill="${levelOf(c, r)}">
       <animate attributeName="opacity" values="${values}" keyTimes="${keyTimes}"
         dur="${T}s" repeatCount="indefinite"/>
-      ${value}
-    </text>`;
-  }).join("");
+    </rect>`;
+        })
+        .join("");
+    })
+    .join("");
 
-  /* corpo: cada segmento segue o mesmo caminho, atrás da cabeça */
-  const segments = Array.from({ length: 34 }, (_, i) => {
+  /* corpo: quadradinhos de contribuição atrás da cabeça */
+  const snakeSvg = Array.from({ length: BODY }, (_, i) => {
     const head = i === 0;
-    const size = head ? 20 : 18;
-    const delay = (i * 0.055).toFixed(3);
-    const opacity = Math.max(0.38, 1 - i * 0.02).toFixed(2);
+    const delay = (i * LAG).toFixed(3);
+    const fill = head ? P.accent : "#8fe03c";
 
     return `
     <g opacity="0">
-      <animate attributeName="opacity" from="0" to="${opacity}" dur="0.25s" begin="${delay}s" fill="freeze"/>
-      <rect x="${-size / 2}" y="${-size / 2}" width="${size}" height="${size}" rx="2.5"
-        fill="${head ? P.accent : "#93cf3e"}"/>
-      ${head ? `<circle cx="3" cy="-3" r="2.2" fill="${P.bg}"/>` : ""}
-      <animateMotion dur="${T}s" repeatCount="indefinite" rotate="auto" begin="${delay}s">
+      <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="${delay}s" fill="freeze"/>
+      <rect x="${-CELL / 2}" y="${-CELL / 2}" width="${CELL}" height="${CELL}" rx="2.6" fill="${fill}"/>
+      ${head ? `<circle cx="3.4" cy="-3.2" r="1.7" fill="#0a0f14"/>` : ""}
+      <animateMotion dur="${T}s" repeatCount="indefinite" begin="${delay}s" rotate="auto">
         <mpath xlink:href="#snakePath" href="#snakePath"/>
       </animateMotion>
     </g>`;
   }).join("");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Cobrinha comendo a stack linha por linha: Next.js, Python, Docker, Kubernetes, Segurança e Swift">
-  <title>Cobrinha comendo a stack</title>
+  /* rótulos de mês e dia, como no gráfico de contribuições */
+  const MONTHS = [
+    ["DEZ", 0],
+    ["JAN", 4],
+    ["FEV", 9],
+    ["MAR", 13],
+    ["ABR", 17],
+    ["MAI", 22],
+    ["JUN", 26],
+    ["JUL", 30],
+    ["AGO", 35],
+    ["SET", 39],
+    ["OUT", 43],
+    ["NOV", 48],
+  ];
+
+  const monthSvg = MONTHS.map(
+    ([label, c]) =>
+      `<text x="${gridX + c * PITCH}" y="${gridY - 12}" font-family="${P.mono}" font-size="9.4" fill="${P.dim}" letter-spacing="0.8">${label}</text>`
+  ).join("\n  ");
+
+  const daySvg = [
+    ["SEG", 1],
+    ["QUA", 3],
+    ["SEX", 5],
+  ]
+    .map(
+      ([label, r]) =>
+        `<text x="${gridX - 10}" y="${rowY(r) + 3.3}" text-anchor="end" font-family="${P.mono}" font-size="9.2" fill="${P.dim}" letter-spacing="0.8">${label}</text>`
+    )
+    .join("\n  ");
+
+  /* legenda menos/mais */
+  const legend = ["#12171e", ...LEVEL];
+  const legendSvg = legend
+    .map(
+      (fill, i) =>
+        `<rect x="${879 + i * 15}" y="${H - 31}" width="11" height="11" rx="2.4" fill="${fill}"/>`
+    )
+    .join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="A cobrinha comendo a stack linha por linha: Next.js, Python, Docker, Kubernetes e Swift, escritos em quadradinhos de contribuição">
+  <title>A cobrinha come a stack</title>
   <defs>
-    <radialGradient id="sg" cx="18%" cy="0%" r="80%">
-      <stop offset="0%" stop-color="${P.accent}" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="${P.accent}" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="scells" width="18" height="18" patternUnits="userSpaceOnUse">
-      <rect x="1" y="1" width="16" height="16" rx="2" fill="#ffffff" fill-opacity="0.016"/>
+    <pattern id="scells" width="${PITCH}" height="${PITCH}" patternUnits="userSpaceOnUse" x="${gridX}" y="${gridY}">
+      <rect width="${CELL}" height="${CELL}" rx="2.6" fill="#12171e"/>
     </pattern>
     <path id="snakePath" d="${path}" fill="none"/>
   </defs>
 
-  <rect width="${W}" height="${H}" fill="${P.bg}"/>
-  <rect width="${W}" height="${H}" fill="url(#scells)"/>
-  <rect width="${W}" height="${H}" fill="url(#sg)"/>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="${P.bg}" stroke="${P.line}"/>
 
-  <text x="28" y="34" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">[[MINIGAME]]</text>
-  <text x="130" y="34" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">COMENDO A STACK</text>
-  <text x="834" y="34" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">PONTOS</text>
-  ${scores}
+  <text x="24" y="34" font-family="${P.sans}" font-size="14.5" fill="${P.ink}">A stack pintada no último ano</text>
+  <text x="976" y="33" text-anchor="end" font-family="${P.mono}" font-size="9.4" fill="${P.dim}" letter-spacing="1.4">MINIGAME · LINHA POR LINHA</text>
 
-  <line x1="28" y1="50" x2="972" y2="50" stroke="${P.line2}"/>
-  <line x1="28" y1="286" x2="972" y2="286" stroke="${P.line2}"/>
+  ${monthSvg}
+  ${daySvg}
 
-  ${itemSvg}
-  ${bursts}
-  ${segments}
+  <rect x="${gridX}" y="${gridY}" width="${gridW}" height="${gridH}" fill="url(#scells)"/>
 
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="none" stroke="${P.line}"/>
+  ${cellSvg}
+
+  ${snakeSvg}
+
+  <text x="24" y="${H - 22}" font-family="${P.sans}" font-size="9.6" fill="${P.muted}">Cada quadradinho pintado é uma letra · a cobrinha come linha por linha</text>
+  <text x="864" y="${H - 22}" text-anchor="end" font-family="${P.sans}" font-size="9.6" fill="${P.muted}">Menos</text>
+  ${legendSvg}
+  <text x="976" y="${H - 22}" text-anchor="end" font-family="${P.sans}" font-size="9.6" fill="${P.muted}">Mais</text>
 </svg>`;
 }
 
@@ -935,7 +1042,7 @@ ${certs}
 
 <div align="center">
 
-![A cobrinha comendo a stack](assets/cobrinha.svg)
+![A cobrinha comendo a stack em quadradinhos de contribuição](assets/cobrinha.svg)
 
 </div>
 

@@ -131,7 +131,7 @@ Segurança em profundidade: identidade, aplicação, API, infraestrutura e monit
 
 <div align="center">
 
-![A cobrinha comendo a stack](assets/cobrinha.svg)
+![A cobrinha comendo a stack em quadradinhos de contribuição](assets/cobrinha.svg)
 
 </div>
 
