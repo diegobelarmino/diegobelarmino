@@ -64,18 +64,44 @@ const wrap = (text, max) => {
 const BADGES = [
   ["Python", "python"],
   ["TypeScript", "typescript"],
+  ["JavaScript", "javascript"],
   ["React", "react"],
   ["Next.js", "nextdotjs"],
   ["Node.js", "nodedotjs"],
   ["Flask", "flask"],
   ["FastAPI", "fastapi"],
   ["PostgreSQL", "postgresql"],
+  ["MySQL", "mysql"],
   ["Redis", "redis"],
   ["Docker", "docker"],
   ["Kubernetes", "kubernetes"],
   ["Linux", "linux"],
+  ["Nginx", "nginx"],
   ["GitHub%20Actions", "githubactions"],
+  ["Git", "git"],
+  ["GitHub", "github"],
+  ["OpenAPI", "openapiinitiative"],
+  ["JWT", "jsonwebtokens"],
+  ["PWA", "pwa"],
+  ["HTML5", "html5"],
+  ["CSS3", "css"],
+  ["Bash", "gnubash"],
+  ["Pandas", "pandas"],
+  ["Scikit--Learn", "scikitlearn"],
+  ["Matplotlib", null],
+  ["Streamlit", "streamlit"],
+  ["pytest", "pytest"],
+  ["Ruff", "ruff"],
+  ["PyPI", "pypi"],
+  ["npm", "npm"],
+  ["OWASP", "owasp"],
+  ["n8n", "n8n"],
+  ["Azure%20AI", null],
   ["Swift", "swift"],
+  ["SwiftUI", null],
+  ["Xcode", "xcode"],
+  ["iOS", "ios"],
+  ["MCP", null],
 ];
 
 const badgeRow = () => {
@@ -86,8 +112,9 @@ const badgeRow = () => {
     .map((row) =>
       row
         .map(([label, logo]) => {
-          const alt = label.replace(/%20/g, " ");
-          return `![${alt}](https://img.shields.io/badge/-${label}-000?style=flat&logo=${logo})`;
+          const alt = label.replace(/%20/g, " ").replace(/--/g, "-");
+          const icon = logo ? `&logo=${logo}` : "";
+          return `![${alt}](https://img.shields.io/badge/-${label}-000?style=flat${icon})`;
         })
         .join(" ")
     )
@@ -223,10 +250,8 @@ function banner(d) {
       <line x1="648" y1="152" x2="952" y2="152" stroke="${P.line2}"/>
       ${boxRows}
       <line x1="672" y1="304" x2="928" y2="304" stroke="${P.line2}"/>
-      <text x="672" y="322" font-family="${P.mono}" font-size="10.5" fill="${P.muted}" letter-spacing="0.3">● prefeitura de catanduva</text>
+      <text x="672" y="322" font-family="${P.mono}" font-size="10.5" fill="${P.muted}" letter-spacing="0.3">● actus sistemas</text>
       <text x="928" y="322" text-anchor="end" font-family="${P.mono}" font-size="10.5" fill="${P.accent}" letter-spacing="0.3">active</text>
-      <text x="672" y="338" font-family="${P.mono}" font-size="10.5" fill="${P.muted}" letter-spacing="0.3">● actus sistemas</text>
-      <text x="928" y="338" text-anchor="end" font-family="${P.mono}" font-size="10.5" fill="${P.accent}" letter-spacing="0.3">active</text>
     </g>
 
     <!-- rodapé com números -->
@@ -974,7 +999,7 @@ function readme(d) {
 
 [![Sobre](assets/titulo-sobre.svg)](https://diegobelarmino.github.io/#sobre)
 
-Desenvolvedor full stack e analista de sistemas com **10+ anos** de código em produção. Atuo na área de Tecnologia da Informação da **Prefeitura Municipal de Catanduva** e sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
+Desenvolvedor full stack e analista de sistemas com **10+ anos** de código em produção. Sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
 
 Trabalho as duas pontas com profundidade: no **front-end**, Next.js, React e TypeScript com componentes, estados de loading e erro, acessibilidade e PWA; no **back-end**, Flask, FastAPI e Node.js com APIs REST, contrato, autenticação JWT, autorização, webhooks e integrações; no **dado**, MySQL, PostgreSQL e Redis com modelagem, índices e consultas de produção.
 

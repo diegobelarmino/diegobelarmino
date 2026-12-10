@@ -97,10 +97,8 @@
       <text x="672" y="276" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#3ee8c4" letter-spacing="0.3">$ docker ps</text>
       <text x="672" y="296" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">k8s · nginx · linux · ci/cd</text>
       <line x1="672" y1="304" x2="928" y2="304" stroke="#12171e"/>
-      <text x="672" y="322" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">● prefeitura de catanduva</text>
+      <text x="672" y="322" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">● actus sistemas</text>
       <text x="928" y="322" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#c8f751" letter-spacing="0.3">active</text>
-      <text x="672" y="338" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a94a3" letter-spacing="0.3">● actus sistemas</text>
-      <text x="928" y="338" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#c8f751" letter-spacing="0.3">active</text>
     </g>
 
     <!-- rodapé com números -->
