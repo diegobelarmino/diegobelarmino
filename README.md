@@ -14,7 +14,7 @@
 <br>
 
 <sub>Desenvolvimento assistido por IA</sub><br>
-![OpenCode](https://img.shields.io/badge/-OpenCode-000?style=flat&logo=opencode) ![Claude](https://img.shields.io/badge/-Claude-000?style=flat&logo=claude) ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000?style=flat&logo=githubcopilot) ![Gemini](https://img.shields.io/badge/-Gemini-000?style=flat&logo=googlegemini) ![DeepSeek](https://img.shields.io/badge/-DeepSeek-000?style=flat&logo=deepseek) ![Cursor](https://img.shields.io/badge/-Cursor-000?style=flat&logo=cursor)
+![OpenCode](https://img.shields.io/badge/-OpenCode-000?style=flat&logo=opencode) ![Claude](https://img.shields.io/badge/-Claude-000?style=flat&logo=claude) ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000?style=flat&logo=githubcopilot) ![Gemini](https://img.shields.io/badge/-Gemini-000?style=flat&logo=googlegemini) ![Codex](https://img.shields.io/badge/-Codex-000?style=flat) ![Cursor](https://img.shields.io/badge/-Cursor-000?style=flat&logo=cursor)
 
 </div>
 

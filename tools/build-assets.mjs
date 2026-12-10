@@ -123,7 +123,7 @@ const AI_BADGES = [
   ["Claude", "claude"],
   ["GitHub%20Copilot", "githubcopilot"],
   ["Gemini", "googlegemini"],
-  ["DeepSeek", "deepseek"],
+  ["Codex", null],
   ["Cursor", "cursor"],
 ];
 
