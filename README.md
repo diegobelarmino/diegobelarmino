@@ -120,12 +120,12 @@ Segurança em profundidade: identidade, aplicação, API, infraestrutura e monit
 
 [![Credenciais](assets/titulo-credenciais.svg)](https://diegobelarmino.github.io/#certificacoes)
 
-| Certificação | Emissor | Data | Credencial |
-| --- | --- | --- | --- |
-| **AI-900 · Fundamentos de IA no Azure** | Fundação Bradesco · Microsoft | dez 2026 | `14ED2CEF-2EC8-4BC2-BFAF-1D1BAD388186` |
-| **Oracle for Devs** | Rocketseat | dez 2026 | `740673f5-f3d2-44ba-8688-9361921ab8b4` |
-| **Cibersegurança** | Rocketseat | dez 2026 | `f87eaebd-15d5-4afa-83df-f45713168060` |
-| **Agentes de IA com n8n** | Rocketseat | nov 2026 | `473a796f-31ad-45f0-88bd-f31f591dfbe2` |
+| Certificação | Emissor | Credencial |
+| --- | --- | --- |
+| **AI-900 · Fundamentos de IA no Azure** | Fundação Bradesco · Microsoft | `14ED2CEF-2EC8-4BC2-BFAF-1D1BAD388186` |
+| **Oracle for Devs** | Rocketseat | `740673f5-f3d2-44ba-8688-9361921ab8b4` |
+| **Cibersegurança** | Rocketseat | `f87eaebd-15d5-4afa-83df-f45713168060` |
+| **Agentes de IA com n8n** | Rocketseat | `473a796f-31ad-45f0-88bd-f31f591dfbe2` |
 
 ![Cobrinha](assets/titulo-cobrinha.svg)
 
