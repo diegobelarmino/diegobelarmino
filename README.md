@@ -2,6 +2,20 @@
 
 [![Diego Belarmino — Senior Full Stack Engineer](assets/banner.svg)](https://diegobelarmino.github.io)
 
+<br>
+
+![Python](https://img.shields.io/badge/-Python-000?style=flat&logo=python) ![TypeScript](https://img.shields.io/badge/-TypeScript-000?style=flat&logo=typescript) ![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=flat&logo=javascript) ![React](https://img.shields.io/badge/-React-000?style=flat&logo=react) ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat&logo=nextdotjs) ![Node.js](https://img.shields.io/badge/-Node.js-000?style=flat&logo=nodedotjs) ![Flask](https://img.shields.io/badge/-Flask-000?style=flat&logo=flask)<br>
+![FastAPI](https://img.shields.io/badge/-FastAPI-000?style=flat&logo=fastapi) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?style=flat&logo=postgresql) ![MySQL](https://img.shields.io/badge/-MySQL-000?style=flat&logo=mysql) ![Redis](https://img.shields.io/badge/-Redis-000?style=flat&logo=redis) ![Docker](https://img.shields.io/badge/-Docker-000?style=flat&logo=docker) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-000?style=flat&logo=kubernetes) ![Linux](https://img.shields.io/badge/-Linux-000?style=flat&logo=linux)<br>
+![Nginx](https://img.shields.io/badge/-Nginx-000?style=flat&logo=nginx) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-000?style=flat&logo=githubactions) ![Git](https://img.shields.io/badge/-Git-000?style=flat&logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-000?style=flat&logo=github) ![OpenAPI](https://img.shields.io/badge/-OpenAPI-000?style=flat&logo=openapiinitiative) ![JWT](https://img.shields.io/badge/-JWT-000?style=flat&logo=jsonwebtokens) ![PWA](https://img.shields.io/badge/-PWA-000?style=flat&logo=pwa)<br>
+![HTML5](https://img.shields.io/badge/-HTML5-000?style=flat&logo=html5) ![CSS3](https://img.shields.io/badge/-CSS3-000?style=flat&logo=css) ![Bash](https://img.shields.io/badge/-Bash-000?style=flat&logo=gnubash) ![Pandas](https://img.shields.io/badge/-Pandas-000?style=flat&logo=pandas) ![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-000?style=flat&logo=scikitlearn) ![Matplotlib](https://img.shields.io/badge/-Matplotlib-000?style=flat) ![Streamlit](https://img.shields.io/badge/-Streamlit-000?style=flat&logo=streamlit)<br>
+![pytest](https://img.shields.io/badge/-pytest-000?style=flat&logo=pytest) ![Ruff](https://img.shields.io/badge/-Ruff-000?style=flat&logo=ruff) ![PyPI](https://img.shields.io/badge/-PyPI-000?style=flat&logo=pypi) ![npm](https://img.shields.io/badge/-npm-000?style=flat&logo=npm) ![OWASP](https://img.shields.io/badge/-OWASP-000?style=flat&logo=owasp) ![n8n](https://img.shields.io/badge/-n8n-000?style=flat&logo=n8n) ![Azure AI](https://img.shields.io/badge/-Azure%20AI-000?style=flat)<br>
+![Swift](https://img.shields.io/badge/-Swift-000?style=flat&logo=swift) ![SwiftUI](https://img.shields.io/badge/-SwiftUI-000?style=flat) ![Xcode](https://img.shields.io/badge/-Xcode-000?style=flat&logo=xcode) ![iOS](https://img.shields.io/badge/-iOS-000?style=flat&logo=ios) ![MCP](https://img.shields.io/badge/-MCP-000?style=flat)
+
+<br>
+
+<sub>Desenvolvimento assistido por IA</sub><br>
+![OpenCode](https://img.shields.io/badge/-OpenCode-000?style=flat&logo=opencode) ![Claude](https://img.shields.io/badge/-Claude-000?style=flat&logo=claude) ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000?style=flat&logo=githubcopilot) ![Gemini](https://img.shields.io/badge/-Gemini-000?style=flat&logo=googlegemini) ![DeepSeek](https://img.shields.io/badge/-DeepSeek-000?style=flat&logo=deepseek) ![Cursor](https://img.shields.io/badge/-Cursor-000?style=flat&logo=cursor)
+
 </div>
 
 [![Sobre](assets/titulo-sobre.svg)](https://diegobelarmino.github.io/#sobre)
@@ -60,17 +74,6 @@ Do clique ao container: cada camada tem dono, teste e plano de volta. Segurança
 <div align="center">
 
 ![Stack](assets/stack.svg)
-
-</div>
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/-Python-000?style=flat&logo=python) ![TypeScript](https://img.shields.io/badge/-TypeScript-000?style=flat&logo=typescript) ![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=flat&logo=javascript) ![React](https://img.shields.io/badge/-React-000?style=flat&logo=react) ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat&logo=nextdotjs) ![Node.js](https://img.shields.io/badge/-Node.js-000?style=flat&logo=nodedotjs) ![Flask](https://img.shields.io/badge/-Flask-000?style=flat&logo=flask)<br>
-![FastAPI](https://img.shields.io/badge/-FastAPI-000?style=flat&logo=fastapi) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?style=flat&logo=postgresql) ![MySQL](https://img.shields.io/badge/-MySQL-000?style=flat&logo=mysql) ![Redis](https://img.shields.io/badge/-Redis-000?style=flat&logo=redis) ![Docker](https://img.shields.io/badge/-Docker-000?style=flat&logo=docker) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-000?style=flat&logo=kubernetes) ![Linux](https://img.shields.io/badge/-Linux-000?style=flat&logo=linux)<br>
-![Nginx](https://img.shields.io/badge/-Nginx-000?style=flat&logo=nginx) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-000?style=flat&logo=githubactions) ![Git](https://img.shields.io/badge/-Git-000?style=flat&logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-000?style=flat&logo=github) ![OpenAPI](https://img.shields.io/badge/-OpenAPI-000?style=flat&logo=openapiinitiative) ![JWT](https://img.shields.io/badge/-JWT-000?style=flat&logo=jsonwebtokens) ![PWA](https://img.shields.io/badge/-PWA-000?style=flat&logo=pwa)<br>
-![HTML5](https://img.shields.io/badge/-HTML5-000?style=flat&logo=html5) ![CSS3](https://img.shields.io/badge/-CSS3-000?style=flat&logo=css) ![Bash](https://img.shields.io/badge/-Bash-000?style=flat&logo=gnubash) ![Pandas](https://img.shields.io/badge/-Pandas-000?style=flat&logo=pandas) ![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-000?style=flat&logo=scikitlearn) ![Matplotlib](https://img.shields.io/badge/-Matplotlib-000?style=flat) ![Streamlit](https://img.shields.io/badge/-Streamlit-000?style=flat&logo=streamlit)<br>
-![pytest](https://img.shields.io/badge/-pytest-000?style=flat&logo=pytest) ![Ruff](https://img.shields.io/badge/-Ruff-000?style=flat&logo=ruff) ![PyPI](https://img.shields.io/badge/-PyPI-000?style=flat&logo=pypi) ![npm](https://img.shields.io/badge/-npm-000?style=flat&logo=npm) ![OWASP](https://img.shields.io/badge/-OWASP-000?style=flat&logo=owasp) ![n8n](https://img.shields.io/badge/-n8n-000?style=flat&logo=n8n) ![Azure AI](https://img.shields.io/badge/-Azure%20AI-000?style=flat)<br>
-![Swift](https://img.shields.io/badge/-Swift-000?style=flat&logo=swift) ![SwiftUI](https://img.shields.io/badge/-SwiftUI-000?style=flat) ![Xcode](https://img.shields.io/badge/-Xcode-000?style=flat&logo=xcode) ![iOS](https://img.shields.io/badge/-iOS-000?style=flat&logo=ios) ![MCP](https://img.shields.io/badge/-MCP-000?style=flat)
 
 </div>
 

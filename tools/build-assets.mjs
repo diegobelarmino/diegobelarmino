@@ -104,22 +104,30 @@ const BADGES = [
   ["MCP", null],
 ];
 
+const badge = ([label, logo]) => {
+  const alt = label.replace(/%20/g, " ").replace(/--/g, "-");
+  const icon = logo ? `&logo=${logo}` : "";
+  return `![${alt}](https://img.shields.io/badge/-${label}-000?style=flat${icon})`;
+};
+
 const badgeRow = () => {
   const rows = [];
   for (let i = 0; i < BADGES.length; i += 7) rows.push(BADGES.slice(i, i + 7));
 
-  return rows
-    .map((row) =>
-      row
-        .map(([label, logo]) => {
-          const alt = label.replace(/%20/g, " ").replace(/--/g, "-");
-          const icon = logo ? `&logo=${logo}` : "";
-          return `![${alt}](https://img.shields.io/badge/-${label}-000?style=flat${icon})`;
-        })
-        .join(" ")
-    )
-    .join("<br>\n");
+  return rows.map((row) => row.map(badge).join(" ")).join("<br>\n");
 };
+
+/* ferramentas de desenvolvimento assistido por IA */
+const AI_BADGES = [
+  ["OpenCode", "opencode"],
+  ["Claude", "claude"],
+  ["GitHub%20Copilot", "githubcopilot"],
+  ["Gemini", "googlegemini"],
+  ["DeepSeek", "deepseek"],
+  ["Cursor", "cursor"],
+];
+
+const aiRow = () => AI_BADGES.map(badge).join(" ");
 
 
 const defsBase = () => `
@@ -995,6 +1003,15 @@ function readme(d) {
 
 [![Diego Belarmino — Senior Full Stack Engineer](assets/banner.svg)](https://diegobelarmino.github.io)
 
+<br>
+
+${badgeRow()}
+
+<br>
+
+<sub>Desenvolvimento assistido por IA</sub><br>
+${aiRow()}
+
 </div>
 
 [![Sobre](assets/titulo-sobre.svg)](https://diegobelarmino.github.io/#sobre)
@@ -1053,12 +1070,6 @@ Do clique ao container: cada camada tem dono, teste e plano de volta. Segurança
 <div align="center">
 
 ![Stack](assets/stack.svg)
-
-</div>
-
-<div align="center">
-
-${badgeRow()}
 
 </div>
 
