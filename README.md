@@ -63,6 +63,13 @@ Do clique ao container: cada camada tem dono, teste e plano de volta. Segurança
 
 </div>
 
+<div align="center">
+
+![Python](https://img.shields.io/badge/-Python-000?style=flat&logo=python) ![TypeScript](https://img.shields.io/badge/-TypeScript-000?style=flat&logo=typescript) ![React](https://img.shields.io/badge/-React-000?style=flat&logo=react) ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat&logo=nextdotjs) ![Node.js](https://img.shields.io/badge/-Node.js-000?style=flat&logo=nodedotjs) ![Flask](https://img.shields.io/badge/-Flask-000?style=flat&logo=flask) ![FastAPI](https://img.shields.io/badge/-FastAPI-000?style=flat&logo=fastapi)<br>
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?style=flat&logo=postgresql) ![Redis](https://img.shields.io/badge/-Redis-000?style=flat&logo=redis) ![Docker](https://img.shields.io/badge/-Docker-000?style=flat&logo=docker) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-000?style=flat&logo=kubernetes) ![Linux](https://img.shields.io/badge/-Linux-000?style=flat&logo=linux) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-000?style=flat&logo=githubactions) ![Swift](https://img.shields.io/badge/-Swift-000?style=flat&logo=swift)
+
+</div>
+
 [![Segurança](assets/titulo-seguranca.svg)](https://diegobelarmino.github.io/#seguranca)
 
 Segurança em profundidade: identidade, aplicação, API, infraestrutura e monitoramento. Cada camada tem controle próprio — e nenhum deles sozinho carrega o sistema.

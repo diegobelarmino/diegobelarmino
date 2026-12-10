@@ -60,6 +60,41 @@ const wrap = (text, max) => {
   return lines;
 };
 
+/* badges de tecnologia do shields.io: [rótulo, slug do simple-icons] */
+const BADGES = [
+  ["Python", "python"],
+  ["TypeScript", "typescript"],
+  ["React", "react"],
+  ["Next.js", "nextdotjs"],
+  ["Node.js", "nodedotjs"],
+  ["Flask", "flask"],
+  ["FastAPI", "fastapi"],
+  ["PostgreSQL", "postgresql"],
+  ["Redis", "redis"],
+  ["Docker", "docker"],
+  ["Kubernetes", "kubernetes"],
+  ["Linux", "linux"],
+  ["GitHub%20Actions", "githubactions"],
+  ["Swift", "swift"],
+];
+
+const badgeRow = () => {
+  const rows = [];
+  for (let i = 0; i < BADGES.length; i += 7) rows.push(BADGES.slice(i, i + 7));
+
+  return rows
+    .map((row) =>
+      row
+        .map(([label, logo]) => {
+          const alt = label.replace(/%20/g, " ");
+          return `![${alt}](https://img.shields.io/badge/-${label}-000?style=flat&logo=${logo})`;
+        })
+        .join(" ")
+    )
+    .join("<br>\n");
+};
+
+
 const defsBase = () => `
   <defs>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
@@ -993,6 +1028,12 @@ Do clique ao container: cada camada tem dono, teste e plano de volta. Segurança
 <div align="center">
 
 ![Stack](assets/stack.svg)
+
+</div>
+
+<div align="center">
+
+${badgeRow()}
 
 </div>
 
