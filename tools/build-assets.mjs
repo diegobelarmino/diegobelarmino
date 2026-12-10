@@ -85,10 +85,10 @@ function banner(d) {
   const W = 1000;
   const H = 440;
   const roles = [
-    "CONSTRUO AUTOMAÇÕES COM AGENTES DE IA",
-    "DESENVOLVO FULL STACK COM NEXT.JS E PYTHON",
-    "ADMINISTRO VPS LINUX DO BANCO AO NGINX",
-    "INTEGRO LLMS EM FLUXOS DE N8N",
+    "CONSTRUO PRODUTOS FULL STACK COM NEXT.JS E PYTHON",
+    "CONTAINERIZO E ORQUESTRO COM DOCKER E KUBERNETES",
+    "AUTOMATIZO OPERAÇÕES COM AGENTES DE IA E LLMS",
+    "ENDUREÇO AMBIENTES COM FOCO EM CIBERSEGURANÇA",
   ];
 
   const CW = 7.15; // avanço aproximado da mono em 11.9px
@@ -107,16 +107,8 @@ function banner(d) {
     typed += `
     <g opacity="0">
       ${gate}
-      <clipPath id="type${i}">
-        <rect x="${RX}" y="${RY - 14}" width="0" height="22">
-          <animate attributeName="width" values="0;${w};${w};0;0" keyTimes="0;0.085;0.24;0.245;1"
-            dur="${CYCLE}s" begin="${begin}s" repeatCount="indefinite"/>
-        </rect>
-      </clipPath>
-      <g clip-path="url(#type${i})">
-        <text x="${RX}" y="${RY}" font-family="${P.mono}" font-size="11.9" fill="${P.ink}"
-          letter-spacing="0.4">${esc(role)}</text>
-      </g>
+      <text x="${RX}" y="${RY}" font-family="${P.mono}" font-size="11.9" fill="${P.ink}"
+        letter-spacing="0.4">${esc(role)}</text>
       <rect x="${RX + w + 4}" y="${RY - 11}" width="7" height="13" fill="${P.accent}">
         <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
       </rect>
@@ -127,9 +119,10 @@ function banner(d) {
     ["$ whoami", P.accent2],
     ["diego belarmino", P.muted],
     ["$ cat stack.txt", P.accent2],
-    ["next.js · react · python", P.muted],
-    ["flask · mysql · n8n · llms", P.muted],
-    ["$ systemctl status", P.accent2],
+    ["next.js · react · python · node", P.muted],
+    ["mysql · postgres · redis · n8n", P.muted],
+    ["$ docker ps", P.accent2],
+    ["nginx · k8s · linux · ci/cd", P.muted],
   ];
 
   const boxRows = boxLines
@@ -139,12 +132,10 @@ function banner(d) {
     )
     .join("\n      ");
 
-  const stats = [
-    ["10+", "ANOS DE CÓDIGO"],
-    ["4", "CERTIFICAÇÕES"],
-    ["4", "PROJETOS PÚBLICOS"],
-    ["1", "EMPRESA FUNDADA"],
-  ];
+  const stats = d.stats.map((s) => [
+    `${s.value}${s.suffix ?? ""}`,
+    s.label.toUpperCase(),
+  ]);
 
   const statsSvg = stats
     .map(([value, label], i) => {
@@ -181,8 +172,7 @@ function banner(d) {
     <!-- texto principal -->
     <text x="48" y="94" font-family="${P.mono}" font-size="11" fill="${P.accent}" letter-spacing="2.2">[[01_00_BEM_VINDO]]</text>
 
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.9s" begin="0.15s" fill="freeze"/>
+    <g>
       <text x="46" y="182" font-family="${P.display}" font-size="88" fill="${P.ink}" letter-spacing="-2" transform="scale(0.84 1)">DIEGO</text>
       <text x="46" y="258" font-family="${P.display}" font-size="88" fill="${P.ink}" letter-spacing="-2" transform="scale(0.84 1)">BELARMINO</text>
     </g>
@@ -194,18 +184,19 @@ function banner(d) {
     </g>
 
     <!-- cartão terminal -->
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.5s" fill="freeze"/>
+    <g>
       <rect x="648" y="120" width="304" height="224" rx="10" fill="${P.bg2}" stroke="${P.line}"/>
       <circle cx="668" cy="138" r="4" fill="#ff5f57" opacity="0.7"/>
       <circle cx="682" cy="138" r="4" fill="#febc2e" opacity="0.7"/>
       <circle cx="696" cy="138" r="4" fill="#28c840" opacity="0.7"/>
+      <text x="938" y="142" text-anchor="end" font-family="${P.mono}" font-size="9" fill="${P.dim}" letter-spacing="0.8">diego@actus — zsh</text>
       <line x1="648" y1="152" x2="952" y2="152" stroke="${P.line2}"/>
       ${boxRows}
-      <text x="672" y="306" font-family="${P.mono}" font-size="10.5" fill="${P.muted}" letter-spacing="0.3">● prefeitura de catanduva</text>
-      <text x="888" y="306" font-family="${P.mono}" font-size="10.5" fill="${P.accent}" letter-spacing="0.3">active</text>
-      <text x="672" y="326" font-family="${P.mono}" font-size="10.5" fill="${P.muted}" letter-spacing="0.3">● actus sistemas</text>
-      <text x="888" y="326" font-family="${P.mono}" font-size="10.5" fill="${P.accent}" letter-spacing="0.3">active</text>
+      <line x1="672" y1="304" x2="928" y2="304" stroke="${P.line2}"/>
+      <text x="672" y="322" font-family="${P.mono}" font-size="10.5" fill="${P.muted}" letter-spacing="0.3">● prefeitura de catanduva</text>
+      <text x="928" y="322" text-anchor="end" font-family="${P.mono}" font-size="10.5" fill="${P.accent}" letter-spacing="0.3">active</text>
+      <text x="672" y="338" font-family="${P.mono}" font-size="10.5" fill="${P.muted}" letter-spacing="0.3">● actus sistemas</text>
+      <text x="928" y="338" text-anchor="end" font-family="${P.mono}" font-size="10.5" fill="${P.accent}" letter-spacing="0.3">active</text>
     </g>
 
     <!-- rodapé com números -->
@@ -259,16 +250,16 @@ function marqueeStrip() {
     {
       y: 34,
       text:
-        "$ python -m flask run   ·   $ mysql -u root -p   ·   $ nginx -s reload   ·   " +
-        "$ systemctl restart actus   ·   $ n8n start   ·   $ git push origin main   ·   ",
+        "$ docker compose up -d   ·   $ kubectl get pods   ·   $ nginx -s reload   ·   " +
+        "$ systemctl status actus   ·   $ n8n start   ·   $ git push origin main   ·   ",
       dur: 30,
       reverse: false,
     },
     {
       y: 76,
       text:
-        "NEXT.JS · REACT · PYTHON · FLASK · MYSQL · N8N · AGENTES DE IA · LLMS · LINUX · NGINX · VPS · ",
-      dur: 38,
+        "NEXT.JS · REACT · PYTHON · NODE.JS · FLASK · MYSQL · POSTGRESQL · REDIS · DOCKER · KUBERNETES · LINUX · NGINX · N8N · LLMS · OWASP · LGPD · CI/CD · ",
+      dur: 48,
       reverse: true,
     },
   ];
@@ -371,10 +362,10 @@ function snakeGame() {
   const path = `M ${samples.map((s) => `${s.x} ${s.y.toFixed(1)}`).join(" L ")}`;
   const items = [
     { x: 110, label: "FULL STACK" },
-    { x: 300, label: "PYTHON" },
-    { x: 490, label: "N8N" },
-    { x: 680, label: "LLMS" },
-    { x: 870, label: "LINUX" },
+    { x: 300, label: "DOCKER · K8S" },
+    { x: 490, label: "IA & AUTO" },
+    { x: 680, label: "SEGURANÇA" },
+    { x: 870, label: "CI/CD" },
   ];
 
   const eats = items.map((it) => fracAt(it.x));
@@ -507,8 +498,7 @@ function stackTable(stack) {
     .map((group, i) => {
       const y = 66 + i * rowH;
       return `
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="${0.15 + i * 0.08}s" fill="freeze"/>
+    <g>
       <line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="${P.line2}"/>
       <text x="3" y="${y + 32}" font-family="${P.mono}" font-size="11" fill="${P.accent}" letter-spacing="1.8">${esc(group.layer)}</text>
       <text x="233" y="${y + 32}" font-family="${P.sans}" font-size="14.5" fill="${P.muted}">${esc(group.items.join(" · "))}</text>
@@ -523,6 +513,157 @@ function stackTable(stack) {
   <text x="233" y="26" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">FERRAMENTAS</text>
   ${rows}
   <line x1="0" y1="${H - 12}" x2="${W}" y2="${H - 12}" stroke="${P.line2}"/>
+</svg>`;
+}
+
+/* ── vertentes ───────────────────────────────────────────── */
+function pillarsGrid(pillars) {
+  const W = 1000;
+  const cols = 2;
+  const cardW = 488;
+  const cardH = 168;
+  const gap = 16;
+  const rows = Math.ceil(pillars.length / cols);
+  const H = rows * cardH + (rows - 1) * gap;
+
+  const cards = pillars
+    .map((p, i) => {
+      const col = i % cols;
+      const row = Math.floor(i / cols);
+      const x = col * (cardW + gap);
+      const y = row * (cardH + gap);
+      const desc = wrap(p.description, 62).slice(0, 3);
+
+      let cursor = x + 24;
+      const chips = p.tags
+        .map((t) => {
+          const w = Math.round(t.length * 5.9 + 20);
+          const chip = `
+      <rect x="${cursor}" y="${y + 128}" width="${w}" height="20" rx="10" fill="none" stroke="${P.line}"/>
+      <text x="${cursor + w / 2}" y="${y + 142}" text-anchor="middle" font-family="${P.mono}" font-size="8.6" fill="${P.muted}" letter-spacing="0.6">${esc(t.toUpperCase())}</text>`;
+          cursor += w + 7;
+          return chip;
+        })
+        .join("");
+
+      return `
+    <g>
+      <rect x="${x + 0.5}" y="${y + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="10" fill="${P.bg2}" stroke="${P.line}"/>
+      <rect x="${x}" y="${y + 16}" width="3" height="${cardH - 32}" fill="${P.accent}"/>
+
+      <text x="${x + cardW - 22}" y="${y + 30}" text-anchor="end" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.4">${esc(p.index)}</text>
+      <text x="${x + 24}" y="${y + 36}" font-family="${P.display}" font-size="23" fill="${P.ink}" letter-spacing="-0.4">${esc(p.title)}</text>
+      <text x="${x + 24}" y="${y + 54}" font-family="${P.mono}" font-size="8.8" fill="${P.accent2}" letter-spacing="1.5">${esc(p.subtitle.toUpperCase())}</text>
+
+      ${desc.map((l, k) => `<text x="${x + 24}" y="${y + 82 + k * 16}" font-family="${P.sans}" font-size="11.4" fill="${P.muted}">${esc(l)}</text>`).join("\n      ")}
+      ${chips}
+    </g>`;
+    })
+    .join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Vertentes de trabalho">
+  <title>Vertentes de trabalho</title>
+  <rect width="${W}" height="${H}" fill="${P.bg}"/>
+  ${cards}
+</svg>`;
+}
+
+/* ── arquitetura em camadas ──────────────────────────────── */
+function architectureDiagram(layers) {
+  const W = 1000;
+  const bandH = 64;
+  const gap = 14;
+  const top = 50;
+  const H = top + layers.length * (bandH + gap) - gap + 34;
+
+  const bands = layers
+    .map((layer, i) => {
+      const y = top + i * (bandH + gap);
+
+      let cursor = 182;
+      const chips = layer.items
+        .map((t) => {
+          const w = Math.round(t.length * 6.6 + 24);
+          const chip = `
+      <rect x="${cursor}" y="${y + 18}" width="${w}" height="28" rx="6" fill="${P.bg}" stroke="${P.line}"/>
+      <text x="${cursor + w / 2}" y="${y + 36}" text-anchor="middle" font-family="${P.mono}" font-size="9.6" fill="${P.muted}" letter-spacing="0.6">${esc(t.toUpperCase())}</text>`;
+          cursor += w + 8;
+          return chip;
+        })
+        .join("");
+
+      const connector =
+        i === layers.length - 1
+          ? ""
+          : `<path d="M166 ${y + bandH + 1} v${gap - 2}" stroke="${P.accent}" stroke-width="1" opacity="0.35"/>`;
+
+      return `
+    <g>
+      <rect x="0.5" y="${y + 0.5}" width="${W - 1}" height="${bandH - 1}" rx="8" fill="${P.bg2}" stroke="${P.line}"/>
+      <rect x="0" y="${y + 14}" width="3" height="${bandH - 28}" fill="${P.accent2}"/>
+      <text x="20" y="${y + 30}" font-family="${P.mono}" font-size="10" fill="${P.accent}" letter-spacing="1.6">${esc(layer.layer)}</text>
+      <text x="20" y="${y + 47}" font-family="${P.mono}" font-size="8.4" fill="${P.dim}" letter-spacing="1.2">L${String(i).padStart(2, "0")}</text>
+      <line x1="168" y1="${y + 12}" x2="168" y2="${y + bandH - 12}" stroke="${P.line2}"/>
+      ${chips}
+      ${connector}
+    </g>`;
+    })
+    .join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Arquitetura em camadas: experiência, aplicação, dados, plataforma e segurança">
+  <title>Arquitetura em camadas</title>
+  <rect width="${W}" height="${H}" fill="${P.bg}"/>
+  <text x="3" y="28" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">CAMADA</text>
+  <text x="182" y="28" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">TECNOLOGIAS</text>
+  ${bands}
+  <text x="3" y="${H - 8}" font-family="${P.mono}" font-size="8.6" fill="${P.dim}" letter-spacing="1.2">SEGURANÇA ATRAVESSA TODAS AS CAMADAS · NÃO É UMA ETAPA NO FIM</text>
+</svg>`;
+}
+
+/* ── processo de entrega ─────────────────────────────────── */
+function processFlow(steps) {
+  const W = 1000;
+  const H = 208;
+  const n = steps.length;
+  const x0 = 64;
+  const x1 = W - 64;
+  const step = (x1 - x0) / (n - 1);
+  const y = 66;
+
+  const nodes = steps
+    .map((s, i) => {
+      const x = x0 + i * step;
+      const detail = wrap(s.detail, 21).slice(0, 2);
+      return `
+    <g>
+      <circle cx="${x}" cy="${y}" r="25" fill="${P.bg2}" stroke="${P.accent}" stroke-opacity="0.55"/>
+      <text x="${x}" y="${y + 4}" text-anchor="middle" font-family="${P.mono}" font-size="11" fill="${P.accent}" letter-spacing="1">${String(i + 1).padStart(2, "0")}</text>
+      <text x="${x}" y="${y + 48}" text-anchor="middle" font-family="${P.display}" font-size="14" fill="${P.ink}" letter-spacing="-0.2">${esc(s.step)}</text>
+      ${detail.map((l, k) => `<text x="${x}" y="${y + 68 + k * 15}" text-anchor="middle" font-family="${P.sans}" font-size="10.4" fill="${P.muted}">${esc(l)}</text>`).join("\n      ")}
+    </g>`;
+    })
+    .join("");
+
+  const connectors = steps
+    .slice(0, -1)
+    .map((_, i) => {
+      const a = x0 + i * step + 30;
+      const b = x0 + (i + 1) * step - 30;
+      return `<line x1="${a}" y1="${y}" x2="${b}" y2="${y}" stroke="${P.line}" stroke-width="1"/>
+      <line x1="${a}" y1="${y}" x2="${b}" y2="${y}" stroke="${P.accent}" stroke-width="1" stroke-opacity="0.5" stroke-dasharray="26 130">
+        <animate attributeName="stroke-dashoffset" values="156;0" dur="2.4s" begin="${i * 0.3}s" repeatCount="indefinite"/>
+      </line>`;
+    })
+    .join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Processo de entrega: diagnóstico, arquitetura, build, container, deploy e monitoramento">
+  <title>Processo de entrega</title>
+  <rect width="${W}" height="${H}" fill="${P.bg}"/>
+  <text x="3" y="28" font-family="${P.mono}" font-size="10" fill="${P.dim}" letter-spacing="1.8">FLUXO DE ENTREGA</text>
+  <line x1="3" y1="40" x2="${W}" y2="40" stroke="${P.line2}"/>
+  ${connectors}
+  ${nodes}
+  <line x1="3" y1="${H - 12}" x2="${W}" y2="${H - 12}" stroke="${P.line2}"/>
 </svg>`;
 }
 
@@ -610,16 +751,19 @@ function readme(d) {
 
 Desenvolvedor full stack e analista de sistemas com **10+ anos** de código em produção. Atuo na área de Tecnologia da Informação da **Prefeitura Municipal de Catanduva** e sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
 
-Trabalho as duas pontas: interfaces em **Next.js e React** na frente, **APIs em Python/Flask e Node.js** no back, **MySQL** no dado e **Linux/VPS** no deploy. Nos últimos anos o foco virou **automação com IA**: fluxos em **n8n**, **agentes** que integram sistemas e **LLMs** para decidir, resumir e executar.
+Trabalho as duas pontas: interfaces em **Next.js e React** na frente, **APIs em Python/Flask e Node.js** no back, **MySQL e PostgreSQL** no dado e **Linux/Nginx** no deploy. A infraestrutura vai junto — **Docker, Kubernetes, CI/CD e observabilidade** — porque sistema que não fica de pé não é sistema.
+
+Nos últimos anos o foco virou **automação com IA** (n8n, agentes e LLMs) e **segurança de verdade**: hardening, OWASP, gestão de segredos e LGPD. Um responsável do diagnóstico ao monitoramento.
 
 \`\`\`python
 diego = {
     "papel": "Senior Full Stack Engineer & Systems Analyst",
     "front": ["Next.js", "React", "TypeScript"],
     "back": ["Python", "Flask", "Node.js", "APIs REST"],
-    "dados": ["MySQL", "Pandas"],
-    "ia": ["n8n", "agentes de IA", "LLMs", "Azure AI"],
-    "infra": ["Linux", "VPS", "Nginx", "GitHub Actions"],
+    "dados": ["MySQL", "PostgreSQL", "Redis", "Pandas"],
+    "ia": ["n8n", "agentes de IA", "LLMs", "RAG", "Azure AI"],
+    "infra": ["Docker", "Kubernetes", "Linux", "Nginx", "CI/CD"],
+    "seguranca": ["OWASP", "hardening", "segredos", "LGPD", "backups"],
     "onde": "Catanduva, SP · remoto",
     "empresa": "Actus Sistemas",
     "sitio": "https://diegobelarmino.github.io",
@@ -632,11 +776,37 @@ diego = {
 
 </div>
 
+[![Vertentes](assets/titulo-vertentes.svg)](https://diegobelarmino.github.io/#sobre)
+
+<div align="center">
+
+![Vertentes de trabalho](assets/pilares.svg)
+
+</div>
+
+[![Arquitetura](assets/titulo-arquitetura.svg)](https://diegobelarmino.github.io/#stack)
+
+Do clique ao container: cada camada tem dono, teste e plano de volta. Segurança não é etapa final — atravessa a experiência, a aplicação, o dado e a plataforma.
+
+<div align="center">
+
+![Arquitetura em camadas](assets/arquitetura.svg)
+
+</div>
+
 [![Stack](assets/titulo-stack.svg)](https://diegobelarmino.github.io/#stack)
 
 <div align="center">
 
 ![Stack](assets/stack.svg)
+
+</div>
+
+[![Processo](assets/titulo-processo.svg)](https://diegobelarmino.github.io/#contato)
+
+<div align="center">
+
+![Processo de entrega](assets/processo.svg)
 
 </div>
 
@@ -697,12 +867,18 @@ await mkdir(OUT, { recursive: true });
 const files = {
   "banner.svg": banner(d),
   "titulo-sobre.svg": sectionTitle("[[02_00_SOBRE]]", "QUEM ESTÁ", "DO OUTRO LADO"),
-  "titulo-stack.svg": sectionTitle("[[03_00_STACK]]", "COM O QUE", "EU TRABALHO"),
-  "titulo-projetos.svg": sectionTitle("[[04_00_PROJETOS]]", "COISAS QUE", "EU CONSTRUÍ"),
-  "titulo-credenciais.svg": sectionTitle("[[05_00_CREDENCIAIS]]", "O QUE EU", "PROVEI SABER"),
+  "titulo-vertentes.svg": sectionTitle("[[03_00_VERTENTES]]", "AS FRENTES", "QUE EU DOMINO"),
+  "titulo-arquitetura.svg": sectionTitle("[[04_00_ARQUITETURA]]", "COMO TUDO", "SE CONECTA"),
+  "titulo-stack.svg": sectionTitle("[[05_00_STACK]]", "COM O QUE", "EU TRABALHO"),
+  "titulo-processo.svg": sectionTitle("[[06_00_PROCESSO]]", "COMO EU", "ENTREGO"),
+  "titulo-projetos.svg": sectionTitle("[[07_00_PROJETOS]]", "COISAS QUE", "EU CONSTRUÍ"),
+  "titulo-credenciais.svg": sectionTitle("[[08_00_CREDENCIAIS]]", "O QUE EU", "PROVEI SABER"),
   "titulo-cobrinha.svg": sectionTitle("[[MINIGAME]]", "A COBRINHA", "COME A STACK"),
-  "titulo-contato.svg": sectionTitle("[[06_00_CONTATO]]", "VAMOS", "CONVERSAR"),
+  "titulo-contato.svg": sectionTitle("[[09_00_CONTATO]]", "VAMOS", "CONVERSAR"),
   "stack.svg": stackTable(d.stack),
+  "pilares.svg": pillarsGrid(d.pillars),
+  "arquitetura.svg": architectureDiagram(d.architecture),
+  "processo.svg": processFlow(d.process),
   "faixa.svg": marqueeStrip(),
   "cobrinha.svg": snakeGame(),
 };

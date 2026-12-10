@@ -8,16 +8,19 @@
 
 Desenvolvedor full stack e analista de sistemas com **10+ anos** de código em produção. Atuo na área de Tecnologia da Informação da **Prefeitura Municipal de Catanduva** e sou fundador da **Actus Sistemas**, onde entrego software sob medida para organizações públicas e privadas.
 
-Trabalho as duas pontas: interfaces em **Next.js e React** na frente, **APIs em Python/Flask e Node.js** no back, **MySQL** no dado e **Linux/VPS** no deploy. Nos últimos anos o foco virou **automação com IA**: fluxos em **n8n**, **agentes** que integram sistemas e **LLMs** para decidir, resumir e executar.
+Trabalho as duas pontas: interfaces em **Next.js e React** na frente, **APIs em Python/Flask e Node.js** no back, **MySQL e PostgreSQL** no dado e **Linux/Nginx** no deploy. A infraestrutura vai junto — **Docker, Kubernetes, CI/CD e observabilidade** — porque sistema que não fica de pé não é sistema.
+
+Nos últimos anos o foco virou **automação com IA** (n8n, agentes e LLMs) e **segurança de verdade**: hardening, OWASP, gestão de segredos e LGPD. Um responsável do diagnóstico ao monitoramento.
 
 ```python
 diego = {
     "papel": "Senior Full Stack Engineer & Systems Analyst",
     "front": ["Next.js", "React", "TypeScript"],
     "back": ["Python", "Flask", "Node.js", "APIs REST"],
-    "dados": ["MySQL", "Pandas"],
-    "ia": ["n8n", "agentes de IA", "LLMs", "Azure AI"],
-    "infra": ["Linux", "VPS", "Nginx", "GitHub Actions"],
+    "dados": ["MySQL", "PostgreSQL", "Redis", "Pandas"],
+    "ia": ["n8n", "agentes de IA", "LLMs", "RAG", "Azure AI"],
+    "infra": ["Docker", "Kubernetes", "Linux", "Nginx", "CI/CD"],
+    "seguranca": ["OWASP", "hardening", "segredos", "LGPD", "backups"],
     "onde": "Catanduva, SP · remoto",
     "empresa": "Actus Sistemas",
     "sitio": "https://diegobelarmino.github.io",
@@ -30,11 +33,37 @@ diego = {
 
 </div>
 
+[![Vertentes](assets/titulo-vertentes.svg)](https://diegobelarmino.github.io/#sobre)
+
+<div align="center">
+
+![Vertentes de trabalho](assets/pilares.svg)
+
+</div>
+
+[![Arquitetura](assets/titulo-arquitetura.svg)](https://diegobelarmino.github.io/#stack)
+
+Do clique ao container: cada camada tem dono, teste e plano de volta. Segurança não é etapa final — atravessa a experiência, a aplicação, o dado e a plataforma.
+
+<div align="center">
+
+![Arquitetura em camadas](assets/arquitetura.svg)
+
+</div>
+
 [![Stack](assets/titulo-stack.svg)](https://diegobelarmino.github.io/#stack)
 
 <div align="center">
 
 ![Stack](assets/stack.svg)
+
+</div>
+
+[![Processo](assets/titulo-processo.svg)](https://diegobelarmino.github.io/#contato)
+
+<div align="center">
+
+![Processo de entrega](assets/processo.svg)
 
 </div>
 

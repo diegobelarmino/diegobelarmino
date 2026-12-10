@@ -22,7 +22,10 @@ verdade e este repositório apenas renderiza.
 | --- | --- |
 | `banner.svg` | topo do README, linkando para o site |
 | `titulo-*.svg` | títulos de seção |
-| `stack.svg` | tabela de stack |
+| `pilares.svg` | as seis frentes de trabalho |
+| `arquitetura.svg` | stack em camadas, da experiência à segurança |
+| `processo.svg` | fluxo de entrega |
+| `stack.svg` | tabela completa de stack |
 | `projeto-*.svg` | um card por projeto |
 
 Tudo com animação SMIL (`<animate>`), que roda dentro de `<img>` no GitHub.

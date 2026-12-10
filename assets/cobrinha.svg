@@ -63,30 +63,30 @@
     <g>
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.3220;0.3340;1"
         dur="11s" repeatCount="indefinite"/>
-      <rect x="262" y="132" width="76" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
+      <rect x="236.5" y="132" width="127" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
       <text x="300" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
-        letter-spacing="1.4" fill="#8a94a3">PYTHON</text>
+        letter-spacing="1.4" fill="#8a94a3">DOCKER · K8S</text>
     </g>
     <g>
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.4944;0.5064;1"
         dur="11s" repeatCount="indefinite"/>
-      <rect x="464.5" y="132" width="51" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
+      <rect x="439" y="132" width="102" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
       <text x="490" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
-        letter-spacing="1.4" fill="#8a94a3">N8N</text>
+        letter-spacing="1.4" fill="#8a94a3">IA &amp; AUTO</text>
     </g>
     <g>
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.6610;0.6730;1"
         dur="11s" repeatCount="indefinite"/>
-      <rect x="650" y="132" width="60" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
+      <rect x="629" y="132" width="102" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
       <text x="680" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
-        letter-spacing="1.4" fill="#8a94a3">LLMS</text>
+        letter-spacing="1.4" fill="#8a94a3">SEGURANÇA</text>
     </g>
     <g>
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8333;0.8453;1"
         dur="11s" repeatCount="indefinite"/>
       <rect x="836" y="132" width="68" height="30" rx="15" fill="#0b0e13" stroke="#1b222c"/>
       <text x="870" y="152" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5"
-        letter-spacing="1.4" fill="#8a94a3">LINUX</text>
+        letter-spacing="1.4" fill="#8a94a3">CI/CD</text>
     </g>
   
     <g opacity="0">
